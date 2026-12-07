@@ -64,7 +64,7 @@ def run(root, output_root, name='tinyclip', population='tiny', snapshot=None, al
                     normalized = outputs[0] / outputs[0].norm(dim=-1, keepdim=True)
                     torch.testing.assert_close(normalized, getattr(whole, embed), atol=1e-5, rtol=1e-4)
                     entries.append({'inputs': arguments, 'outputs': outputs})
-                program = DynamoExporter().export(step, copy.deepcopy(entries[0]['inputs']), DynamoConfig(strict=False))
+                program = DynamoExporter().export(step, copy.deepcopy(entries[0]['inputs']), DynamoConfig(strict=False)).program
                 program = program.run_decompositions(decomp_table={})
                 for case in entries:
                     compare(program.module()(**copy.deepcopy(case['inputs'])), case['outputs'])

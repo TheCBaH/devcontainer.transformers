@@ -226,7 +226,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
             generation_config=GenerationConfig(max_new_tokens=2, pad_token_id=0, eos_token_id=2,
                                                decoder_start_token_id=getattr(config, 'decoder_start_token_id', None),
                                                use_cache=True, cache_implementation='dynamic'))
-        result['upstream_export_for_generation'] = {'status': 'exported', 'components': sorted(generated),
+        result['upstream_export_for_generation'] = {'status': 'exported', 'components': sorted(generated.components),
                                                    'scope': 'capability evaluation; tensor-state adapters verified separately'}
     except Exception as error:
         result['upstream_export_for_generation'] = {'status': 'failed', 'error_category': type(error).__name__}
@@ -243,7 +243,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
                 second_encoder_inputs = make_inputs(entry, config, population, seed=29, root=root)
                 second_encoder_inputs = {key: value for key, value in second_encoder_inputs.items() if not key.startswith('decoder_')}
                 second_encoded = encoder(**copy.deepcopy(second_encoder_inputs))
-                encoder_program = DynamoExporter().export(encoder, copy.deepcopy(encoder_inputs), DynamoConfig(strict=False))
+                encoder_program = DynamoExporter().export(encoder, copy.deepcopy(encoder_inputs), DynamoConfig(strict=False)).program
                 encoder_program = encoder_program.run_decompositions(decomp_table={})
                 compare(encoder_program.module()(**copy.deepcopy(encoder_inputs)), encoded)
                 compare(encoder_program.module()(**copy.deepcopy(second_encoder_inputs)), second_encoded)
@@ -278,7 +278,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
                         patch_mask = mask.unfold(1, patch, patch).unfold(2, patch, patch).any(-1).any(-1)
                         arguments = {'pixel_values': pixels, 'patch_attention_mask': patch_mask}
                         vision_cases.append({'inputs': arguments, 'outputs': vision(**copy.deepcopy(arguments))})
-                    program = DynamoExporter().export(vision, copy.deepcopy(vision_cases[0]['inputs']), DynamoConfig(strict=False))
+                    program = DynamoExporter().export(vision, copy.deepcopy(vision_cases[0]['inputs']), DynamoConfig(strict=False)).program
                     program = program.run_decompositions(decomp_table={})
                     for case in vision_cases:
                         compare(program.module()(**copy.deepcopy(case['inputs'])), case['outputs'])
@@ -288,7 +288,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
                     connector = ConnectorStep(model.model.connector, config).eval()
                     connector_cases = [{'inputs': {'hidden_states': case['outputs'][0]},
                                         'outputs': connector(case['outputs'][0])} for case in vision_cases]
-                    program = DynamoExporter().export(connector, copy.deepcopy(connector_cases[0]['inputs']), DynamoConfig(strict=False))
+                    program = DynamoExporter().export(connector, copy.deepcopy(connector_cases[0]['inputs']), DynamoConfig(strict=False)).program
                     program = program.run_decompositions(decomp_table={})
                     for case in connector_cases:
                         compare(program.module()(**copy.deepcopy(case['inputs'])), case['outputs'])
@@ -306,7 +306,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
                     stage = 'prefill'
             first = prefill(**copy.deepcopy(initial))
             reset_output = prefill(**copy.deepcopy(reset))
-            prefill_program = DynamoExporter().export(prefill, copy.deepcopy(initial), DynamoConfig(strict=False))
+            prefill_program = DynamoExporter().export(prefill, copy.deepcopy(initial), DynamoConfig(strict=False)).program
             prefill_program = prefill_program.run_decompositions(decomp_table={})
             compare(prefill_program.module()(**copy.deepcopy(initial)), first)
             compare(prefill_program.module()(**copy.deepcopy(reset)), reset_output)
@@ -322,7 +322,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
             shapes = {key: ({1: history + 1} if key == mask_name else
                            {2: history} if key.startswith('past_') and '_cross_' not in key else {}) for key in sample}
             decode_program = DynamoExporter().export(decode, copy.deepcopy(sample),
-                DynamoConfig(strict=False, dynamic_shapes=shapes, prefer_deferred_runtime_asserts_over_guards=True))
+                DynamoConfig(strict=False, dynamic_shapes=shapes, prefer_deferred_runtime_asserts_over_guards=True)).program
             decode_program = decode_program.run_decompositions(decomp_table={})
             cases = []
             eager_state, graph_state = first, prefill_program.module()(**copy.deepcopy(initial))
@@ -364,7 +364,7 @@ def run(root, output_root, name='smollm2-135m', population='tiny', snapshot=None
                     picked = by_history[history]
                     if {sequence for sequence, _ in picked} != {'initial', 'reset'}:
                         raise ValueError(f'static history {history} lacks independent initial and reset cases')
-                    static = DynamoExporter().export(decode, copy.deepcopy(picked[0][1]['inputs']), DynamoConfig(strict=False))
+                    static = DynamoExporter().export(decode, copy.deepcopy(picked[0][1]['inputs']), DynamoConfig(strict=False)).program
                     static = static.run_decompositions(decomp_table={})
                     for _, case in picked:
                         compare(static.module()(**copy.deepcopy(case['inputs'])), case['outputs'])

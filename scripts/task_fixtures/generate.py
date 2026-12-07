@@ -156,7 +156,7 @@ def exported(step, inputs, contract):
         shapes = {key: ({1: history + 1} if key == mask else
                         {2: history} if key.startswith('past_') and '_cross_' not in key else {}) for key in inputs}
     program = DynamoExporter().export(step, copy.deepcopy(inputs), DynamoConfig(
-        strict=False, dynamic_shapes=shapes, prefer_deferred_runtime_asserts_over_guards=True))
+        strict=False, dynamic_shapes=shapes, prefer_deferred_runtime_asserts_over_guards=True)).program
     return program.run_decompositions(decomp_table={}).module()
 
 

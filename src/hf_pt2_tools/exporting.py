@@ -127,7 +127,7 @@ def run(root, name, output_root, population='tiny', dtype='fp32', policy='dynamo
                                               strict=False, dynamic_shapes=dynamic_shapes)
                 else:
                     raw = DynamoExporter().export(wrapper, prepared,
-                        DynamoConfig(strict=False, dynamic=False, dynamic_shapes=dynamic_shapes))
+                        DynamoConfig(strict=False, dynamic=False, dynamic_shapes=dynamic_shapes)).program
             if shape == 'dynamic':
                 row['dynamic_ranges'] = {'raw': {str(k): str(v) for k, v in raw.range_constraints.items()}}
             for case, output in zip(cases, expected, strict=True):

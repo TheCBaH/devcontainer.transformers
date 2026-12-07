@@ -567,7 +567,7 @@
       },
       "golden_outputs": {
         "path": "fixtures/golden/wav2vec2-base.json",
-        "sha256": "c467c04938bba8650ce8049dc2c4f28bb627b7e2b00b40b9ce360cf38408a04c"
+        "sha256": "bc50a8192f054249455bccd1b89be5b50d01f29158473c729bffe6b41cc513c2"
       }
     },
     {

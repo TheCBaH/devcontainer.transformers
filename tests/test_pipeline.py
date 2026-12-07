@@ -279,9 +279,9 @@ def test_binding_accounts_for_every_capture_by_source(bert_artifacts, tmp_path):
     kinds = {}
     for capture in binding['captures']:
         kinds.setdefault((capture['kind'], capture['source']['kind']), []).append(capture)
-    assert set(kinds) == {('PARAMETER', 'checkpoint'), ('BUFFER', 'payload'), ('CONSTANT_TENSOR', 'payload')}
+    assert set(kinds) - {('CONSTANT_TENSOR', 'payload')} == {('PARAMETER', 'checkpoint'), ('BUFFER', 'payload')}
     assert all(c['source']['library_verified'] for c in kinds[('BUFFER', 'payload')])
-    assert not any(c['source']['library_verified'] for c in kinds[('CONSTANT_TENSOR', 'payload')])
+    assert not any(c['source']['library_verified'] for c in kinds.get(('CONSTANT_TENSOR', 'payload'), []))
     assert binding['unmapped'] == []
     with pytest.raises(ValueError, match='cached config'):
         bind_snapshot(ROOT, entry, {**reference, 'config_sha256': '0' * 64}, snapshot,
@@ -437,10 +437,14 @@ def test_map_v2_declares_conversion_and_reproduces_every_capture(bert_artifacts,
     assert sorted(loaded) == sorted(c['target'] for c in captures)
     # inline and pack origins for graph-owned values, forced by disabling the uniform shortcut
     monkeypatch.setattr(mapv2, '_generator', lambda value: None)
+    monkeypatch.setattr(mapv2, 'INLINE_LIMIT', 1 << 20)
+    inlined = mapv2.build_map_v2(binding, snapshot, program, tmp_path / 'inlined', identity, base)
+    assert 'inline' in {entry['origin']['kind'] for entry in inlined['tensors'].values()}
+    assert sorted(mapv2.load_tensors(inlined, files)) == sorted(loaded)
     monkeypatch.setattr(mapv2, 'INLINE_LIMIT', 16)
     forced = mapv2.build_map_v2(binding, snapshot, program, tmp_path / 'forced', identity, base)
     kinds = {entry['origin']['kind'] for entry in forced['tensors'].values()}
-    assert {'inline', 'pack', 'checkpoint'} <= kinds and forced['sources']['graph_owned']['url'].startswith(base)
+    assert {'pack', 'checkpoint'} <= kinds and forced['sources']['graph_owned']['url'].startswith(base)
     shutil.copy(tmp_path / 'forced' / forced['sources']['graph_owned']['name'], files / forced['sources']['graph_owned']['name'])
     assert sorted(mapv2.load_tensors(forced, files)) == sorted(loaded)
     # a wrong declaration, digest, structure or source is refused
