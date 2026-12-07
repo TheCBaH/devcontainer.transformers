@@ -681,25 +681,10 @@
       "target": "model.pooler.dense.bias"
     },
     {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_0",
-      "target": "model.lifted_tensor_0"
-    },
-    {
       "dtype": "int64",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_1",
+      "payload_name": "tensor_0",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -717,10 +702,10 @@
   ],
   "counts": {
     "BUFFER": 1,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 39
   },
-  "graph_sha256": "8ae1e7d21d04cf08b51b6676043b3ba230e092a339f1f748c8a24bfcf71c6a1e",
+  "graph_sha256": "164cdc82b908e5f61e6766c1dbf90298224d353474b86a766e95107e3b54885b",
   "module_prefixes": {},
   "schema_version": 1
 }

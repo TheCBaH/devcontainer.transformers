@@ -444,24 +444,9 @@
     },
     {
       "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_model_lifted_tensor_4",
-      "target": "model.model.lifted_tensor_4"
-    },
-    {
-      "dtype": "float32",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_1",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -479,7 +464,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_3",
+      "payload_name": "tensor_2",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -496,10 +481,10 @@
   ],
   "counts": {
     "BUFFER": 2,
-    "CONSTANT_TENSOR": 5,
+    "CONSTANT_TENSOR": 4,
     "PARAMETER": 21
   },
-  "graph_sha256": "fb8c98ace000b28fa35b5f2f841fb3298c920a492c2ebc77935d2bd6a2dc48e3",
+  "graph_sha256": "0cd0d110477333f441e6f3c80fa45496f7479c93e2bd0b9f4462ba0442b20659",
   "module_prefixes": {},
   "schema_version": 1
 }

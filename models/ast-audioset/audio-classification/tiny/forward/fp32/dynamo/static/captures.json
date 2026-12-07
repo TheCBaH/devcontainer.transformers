@@ -475,29 +475,14 @@
       },
       "ssa_name": "p_model_classifier_dense_bias",
       "target": "model.classifier.dense.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_audio_spectrogram_transformer_lifted_tensor_0",
-      "target": "model.audio_spectrogram_transformer.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 27
   },
-  "graph_sha256": "a2d505756303486a931ac7b06427ad728f67901796b2e19476a2cc6a8155795b",
+  "graph_sha256": "982ff4e3d1856ed623770a589dbcc52ffa1b320d1d9fdabe01d47e628c96f0a7",
   "module_prefixes": {},
   "schema_version": 1
 }

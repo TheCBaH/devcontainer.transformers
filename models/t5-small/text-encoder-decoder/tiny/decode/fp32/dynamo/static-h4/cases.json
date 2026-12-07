@@ -21,7 +21,7 @@
         "present_0_cross_key",
         "present_0_cross_value"
       ],
-      "outputs_sha256": "7abe864e0ee11215a2c57ea365d7e8105b85d6fb9cd0620e0ca2a0519f5fdf6a"
+      "outputs_sha256": "1a86fe5fd4eba0c5e12bb87677e1c87f037671026613b47677b9e4f6da8bbfe4"
     },
     {
       "id": "case-01",
@@ -43,7 +43,7 @@
         "present_0_cross_key",
         "present_0_cross_value"
       ],
-      "outputs_sha256": "8472cd2e0385f14530d4c1293c46bc7caf695a7deda9d790a1e7042a9c400b0e"
+      "outputs_sha256": "d9aafbccce0ddc6844bc96c671af10c9e79726cf35f929b75e386319f420c14c"
     }
   ],
   "schema_version": 1,

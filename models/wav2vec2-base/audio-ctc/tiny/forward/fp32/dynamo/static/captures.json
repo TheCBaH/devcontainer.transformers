@@ -562,29 +562,14 @@
       },
       "ssa_name": "p_model_lm_head_bias",
       "target": "model.lm_head.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_wav2vec2_encoder_lifted_tensor_0",
-      "target": "model.wav2vec2.encoder.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 32
   },
-  "graph_sha256": "fa5875e47c8369690f167c4a8d3c6d6e9431efa057486c8506a05298f6ca8303",
+  "graph_sha256": "e10b2bc9f97a72aad18f184436a2c9bee2093db7c68365517bad717e5f1fb135",
   "module_prefixes": {},
   "schema_version": 1
 }

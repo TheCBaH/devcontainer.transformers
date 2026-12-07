@@ -11,7 +11,7 @@
       "outputs": [
         "sentence_embedding"
       ],
-      "outputs_sha256": "4436e79af0b6e52b91cc9b4238be2a88e755b5f129f6605ef0c737011b6e4802"
+      "outputs_sha256": "8ebfa58ae635eccbf2547509fb38606da393978ae480dc1e792adfda2a859ce3"
     },
     {
       "id": "case-01",
@@ -23,7 +23,7 @@
       "outputs": [
         "sentence_embedding"
       ],
-      "outputs_sha256": "200645d54a4e4b48340b35797cbfdaa653ce4b506f6298d589307a69e7b0bd60"
+      "outputs_sha256": "d35b68564f738637c68ad3cce65321ffe3119cdabd7f4c3bc4c1b875b2419980"
     }
   ],
   "schema_version": 1,

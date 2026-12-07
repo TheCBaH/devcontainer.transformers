@@ -891,29 +891,14 @@
       },
       "ssa_name": "p_model_proj_out_weight",
       "target": "model.proj_out.weight"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_model_decoder_lifted_tensor_0",
-      "target": "model.model.decoder.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 51
   },
-  "graph_sha256": "987a723d0d2b7e17bb26850fc763097476bcc4ae9cf5c956d2bf3c41d947798a",
+  "graph_sha256": "f008b86ac831a13c09dc22a150e5c91dc4cd6944b8da80be2385e5b5db9bd78d",
   "module_prefixes": {},
   "schema_version": 1
 }

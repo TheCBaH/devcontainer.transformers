@@ -14,7 +14,7 @@
         "pred_boxes",
         "objectness_logits"
       ],
-      "outputs_sha256": "1fecdde2c0839191aeba6add5a5a325b82bccac53c7a984d39f23bb308d5d3c3"
+      "outputs_sha256": "6009703de01e074d5c47fa64140a286ed62378b4acae8c3aa1399679500c537f"
     },
     {
       "id": "case-01",
@@ -29,7 +29,7 @@
         "pred_boxes",
         "objectness_logits"
       ],
-      "outputs_sha256": "dccbbe80647077ae8b498611a79fd62ff59d2f30390adffe7044bb0d0ecf43b3"
+      "outputs_sha256": "8adb96c1198d161ad642a95b1c5f4550f82e6fe5ed704ebff50d23de976454a3"
     }
   ],
   "schema_version": 1,

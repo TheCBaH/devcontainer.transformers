@@ -15,7 +15,7 @@
         "text_embeds",
         "audio_embeds"
       ],
-      "outputs_sha256": "131c0914aa012cc6c78f15510d8afbf06e9e602651b6f2b956ea6858642d6928"
+      "outputs_sha256": "6208b4fdadd7496a368e03010c4ef5e45442a90661b65222aa7e8e2ff0f6e73d"
     },
     {
       "id": "case-01",
@@ -31,7 +31,7 @@
         "text_embeds",
         "audio_embeds"
       ],
-      "outputs_sha256": "4cddc24015cecefda973358d09d93bd2b4dcf68de9f66f2db6df637badf44153"
+      "outputs_sha256": "a9b5cf68c0a2b091ac1c2fafea28bd864a242d8fb36aef00d43de61e1ae33338"
     }
   ],
   "schema_version": 1,

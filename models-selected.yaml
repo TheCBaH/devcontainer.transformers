@@ -5,8 +5,8 @@ selection:
   release_max_weight_mb: 64
   candidate_count: 37
   selected_count: 35
-  covered_units: 1480
-  total_units: 1480
+  covered_units: 1517
+  total_units: 1517
   uncovered_units: []
   mandatory_categories:
   - audio-classification
@@ -47,7 +47,7 @@ models:
   whisper-tiny:
     artifact_id: whisper-tiny/audio-encoder-decoder/tiny/forward/fp32/dynamo/static
     category: audio-encoder-decoder
-    nodes: 142
+    nodes: 145
     weight_bytes: 169856
     phase: include
   clap-htsat:
@@ -65,7 +65,7 @@ models:
   layoutlmv3-base:
     artifact_id: layoutlmv3-base/document-layout/tiny/forward/fp32/dynamo/static
     category: document-layout
-    nodes: 191
+    nodes: 213
     weight_bytes: 259712
     phase: include
   resnet-18:
@@ -89,7 +89,7 @@ models:
   smolvlm-256m:
     artifact_id: smolvlm-256m/image-text-generation/tiny/forward/fp32/dynamo/static
     category: image-text-generation
-    nodes: 225
+    nodes: 237
     weight_bytes: 373248
     phase: include
   yolos-tiny:
@@ -107,7 +107,7 @@ models:
   esm2-8m:
     artifact_id: esm2-8m/protein-encoder/tiny/forward/fp32/dynamo/static
     category: protein-encoder
-    nodes: 162
+    nodes: 158
     weight_bytes: 77092
     phase: include
   segformer-b0:
@@ -191,13 +191,13 @@ models:
   modernbert-embed:
     artifact_id: modernbert-embed/sentence-embeddings/tiny/forward/fp32/dynamo/static
     category: sentence-embeddings
-    nodes: 178
+    nodes: 170
     weight_bytes: 98944
     phase: ops
   pythia-160m:
     artifact_id: pythia-160m/text-decoder/tiny/forward/fp32/dynamo/static
     category: text-decoder
-    nodes: 135
+    nodes: 131
     weight_bytes: 101376
     phase: ops
   vit-base:
@@ -209,13 +209,13 @@ models:
   smollm2-135m:
     artifact_id: smollm2-135m/text-decoder/tiny/forward/fp32/dynamo/static
     category: text-decoder
-    nodes: 173
+    nodes: 169
     weight_bytes: 361728
     phase: ops
   qwen2-05b:
     artifact_id: qwen2-05b/text-decoder/tiny/forward/fp32/dynamo/static
     category: text-decoder
-    nodes: 173
+    nodes: 169
     weight_bytes: 91264
     phase: ops
   albert-base:

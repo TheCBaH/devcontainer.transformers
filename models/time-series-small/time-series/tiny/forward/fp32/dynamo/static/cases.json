@@ -18,7 +18,7 @@
         "loc",
         "scale"
       ],
-      "outputs_sha256": "2eb6db8c5b24aefb3c229befadc8ddae23068eb979c089eb9e91bab819b2c1f2"
+      "outputs_sha256": "d06690c0ac0661b42a4a6fd70e336baf3d0f3a8f6e0e542ef1314880be153ebb"
     },
     {
       "id": "case-01",
@@ -37,7 +37,7 @@
         "loc",
         "scale"
       ],
-      "outputs_sha256": "a2a1b1d51e44255b7debfb9e6fce8037fbd29ff6aa07fa6cf22881c9786ea488"
+      "outputs_sha256": "d99024ec934da4fb3aa40831b303a9d9ab2064185b6561b8fba2396ed44f6509"
     }
   ],
   "schema_version": 1,

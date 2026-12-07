@@ -10,7 +10,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "abab6bf77e817556de2fdf448a0a461879c5141d793bbfd02ecb3a283bf9ae29",
+      "graph_sha256": "e6f97ec4699c1a3bd6345b4800d8259369f988ff121e9bd8c4bffe4fc3742bd6",
       "status": "verified"
     },
     "prefill": {
@@ -21,7 +21,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "81b09abb9b6088f4c6decd064e9ff33bb5e1c5552806a43c5d5844dc2d5bea22",
+      "graph_sha256": "dd74ab3e281b16c16f158d0b8fb5d7c88243df14cc96d2d36ebe7703f6ca75f2",
       "status": "verified"
     }
   },
@@ -30,19 +30,19 @@
   "producer": {
     "architecture": "aarch64",
     "core_override": false,
-    "core_revision": "ec594858e9ac79619a2a3e4ba2536945e6975c30",
-    "core_source_sha256": "ba920d4dc0ffce490cd1ac2391144907ff417bbc7abe75437515e0e4468b525d",
+    "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
+    "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
     "device": "cpu",
-    "lock_sha256": "9aa194935d71c862f87b53010a57357fb088e780c879ef23d9aca129f4d11fab",
+    "lock_sha256": "eb99027976fa59e27b284f664fe15f4e0db951e0d81db5661acca6e154cadaa3",
     "python": "3.13.12",
-    "tools_sha256": "5c04fc6dcc4451b35c2255ab00777a89d7b7988b2fc7180f3a2cfff062accba4",
+    "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
     "versions": {
-      "numpy": "2.5.3",
+      "numpy": "2.5.5",
       "pt2-export-core": "0.1.0",
       "safetensors": "0.8.0",
       "torch": "2.13.0+cpu",
       "torchvision": "0.28.0+cpu",
-      "transformers": "5.18.0"
+      "transformers": "5.24.0"
     }
   },
   "schema_version": 1,
@@ -59,7 +59,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "4d1aec00e19d22a63f0646abb15bd2fbeade21575a47d53f91002ece32215772",
+      "graph_sha256": "fb3a8344ae4ba2f8c71c7cb2862304b94f00dd08391b5883d5f3c22988cf8e5f",
       "rejected_other_histories": 9,
       "status": "verified"
     },
@@ -75,7 +75,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "fb8c98ace000b28fa35b5f2f841fb3298c920a492c2ebc77935d2bd6a2dc48e3",
+      "graph_sha256": "0cd0d110477333f441e6f3c80fa45496f7479c93e2bd0b9f4462ba0442b20659",
       "rejected_other_histories": 9,
       "status": "verified"
     }

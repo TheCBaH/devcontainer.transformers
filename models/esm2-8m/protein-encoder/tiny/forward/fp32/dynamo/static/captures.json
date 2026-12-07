@@ -680,25 +680,10 @@
       "target": "model.contact_head.regression.bias"
     },
     {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_0",
-      "target": "model.lifted_tensor_0"
-    },
-    {
       "dtype": "int64",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_1",
+      "payload_name": "tensor_0",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -734,10 +719,10 @@
   ],
   "counts": {
     "BUFFER": 2,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 39
   },
-  "graph_sha256": "7b96096cb06d9d173daa8d4d3530d1aa22970e9fc1d71c0b5c86b88befc721ce",
+  "graph_sha256": "c4409a84f6621590ba9a2955b104e954b34aaaeb689303f3b8f372ff164e637f",
   "module_prefixes": {},
   "schema_version": 1
 }

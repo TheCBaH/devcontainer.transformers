@@ -605,20 +605,22 @@
       "live": true,
       "payload_name": "tensor_0",
       "referenced": true,
-      "scalar": true,
-      "shape": [],
+      "scalar": false,
+      "shape": [
+        0
+      ],
       "source": {
         "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
-      "ssa_name": "c_model_model_text_model_lifted_tensor_0",
-      "target": "model.model.text_model.lifted_tensor_0"
+      "ssa_name": "c_model_model_text_model_layers_0_self_attn_lifted_tensor_0",
+      "target": "model.model.text_model.layers.0.self_attn.lifted_tensor_0"
     },
     {
       "dtype": "float32",
       "kind": "CONSTANT_TENSOR",
       "live": true,
-      "payload_name": "tensor_1",
+      "payload_name": "tensor_0",
       "referenced": true,
       "scalar": false,
       "shape": [
@@ -633,26 +635,9 @@
     },
     {
       "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": false,
-      "shape": [
-        0
-      ],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "ssa_name": "c_model_model_text_model_layers_0_self_attn_lifted_tensor_2",
-      "target": "model.model.text_model.layers.0.self_attn.lifted_tensor_2"
-    },
-    {
-      "dtype": "float32",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_1",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -670,7 +655,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_3",
+      "payload_name": "tensor_2",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -687,10 +672,10 @@
   ],
   "counts": {
     "BUFFER": 2,
-    "CONSTANT_TENSOR": 3,
+    "CONSTANT_TENSOR": 2,
     "PARAMETER": 34
   },
-  "graph_sha256": "f87bd02001fcb2620f4f40157a73fa248bc0ae42195dea2c766208a1e39d843a",
+  "graph_sha256": "66e95af080a97668ed25501d58e46937e617b81e38db7fe2c7ae954748d6b9d2",
   "module_prefixes": {},
   "schema_version": 1
 }

@@ -13,7 +13,7 @@
         "iou_scores",
         "pred_masks"
       ],
-      "outputs_sha256": "9efc78b38ffc924c098cefe270a97aba4a2e319c2dc8999815f7142fd89b12fb"
+      "outputs_sha256": "593da11e4cabe75aa32ce2d10dd4c32fca601c22383072a0a1cd511669dcebe9"
     },
     {
       "id": "case-01",
@@ -27,7 +27,7 @@
         "iou_scores",
         "pred_masks"
       ],
-      "outputs_sha256": "bc045d96a4a931a95fbcffcc793384eae3d72efc0e11af5d97db5634fa2484e6"
+      "outputs_sha256": "92e888ffea080d77c9d62d64260146711b158e43c8ad62168d779e93d559cc28"
     }
   ],
   "schema_version": 1,

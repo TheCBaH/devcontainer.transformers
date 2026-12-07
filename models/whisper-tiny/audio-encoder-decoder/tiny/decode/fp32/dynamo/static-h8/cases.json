@@ -12,7 +12,7 @@
         "past_0_cross_key",
         "past_0_cross_value"
       ],
-      "inputs_sha256": "2443e9844e00d10480945f9c7fa5926aaf4e91cf02e0e665e2e7f401a204ec2b",
+      "inputs_sha256": "153bf778e8ee647861d3551704b68cb3f3fd934be230c905335e9c4ed325c1a4",
       "outputs": [
         "logits",
         "present_0_self_key",
@@ -20,7 +20,7 @@
         "present_0_cross_key",
         "present_0_cross_value"
       ],
-      "outputs_sha256": "c51af0cc80d2e65ebbc6ce767997d3fb4024c2efe56dfd1076b9a4664ea6dbf7"
+      "outputs_sha256": "21f7d6c4bf3554df429e2ec07b6b7276427a4327a8f8e733eedbf7519b13e37b"
     },
     {
       "id": "case-01",
@@ -33,7 +33,7 @@
         "past_0_cross_key",
         "past_0_cross_value"
       ],
-      "inputs_sha256": "ca1bcad22ca96014a09cff38da34e0ee58c492c32ecd80b7214bd0f4dadae647",
+      "inputs_sha256": "9e50927b4f7dd27a75d7ea6865b3e92662182ae84fc0dd52c5f962db30c32edc",
       "outputs": [
         "logits",
         "present_0_self_key",
@@ -41,7 +41,7 @@
         "present_0_cross_key",
         "present_0_cross_value"
       ],
-      "outputs_sha256": "cd0a6935f8a5d05357aba077ec5b230a68e5c76d17a9c00016db72a2800d7f1d"
+      "outputs_sha256": "254658f54c2e5328d088fa7cfe0d2ac07eb2b4e5b8808ddfc28068f02bb1fe49"
     }
   ],
   "schema_version": 1,

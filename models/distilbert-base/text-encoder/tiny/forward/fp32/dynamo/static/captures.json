@@ -628,25 +628,10 @@
       "target": "model.transformer.layer.1.output_layer_norm.bias"
     },
     {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_0",
-      "target": "model.lifted_tensor_0"
-    },
-    {
       "dtype": "int64",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_1",
+      "payload_name": "tensor_0",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -664,10 +649,10 @@
   ],
   "counts": {
     "BUFFER": 1,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 36
   },
-  "graph_sha256": "b866b0f32d91add907b73c72cf387a61d19c0e3dcc9b8596a9fc744615c8d07a",
+  "graph_sha256": "1438c2821be52fd872c82f8a537d4f3775851cfe7aeb9d335b329d836f0f3947",
   "module_prefixes": {},
   "schema_version": 1
 }

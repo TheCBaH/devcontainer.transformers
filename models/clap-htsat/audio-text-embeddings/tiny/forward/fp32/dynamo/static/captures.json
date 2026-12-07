@@ -445,7 +445,7 @@
       ],
       "source": {
         "kind": "payload",
-        "value_sha256": "a73ba86525d6d3f78e033ea25775739b2de155627cf01da50ea951af132f33d2"
+        "value_sha256": "6c341cbb48be10f71f7404457feec919679299bbf6c7d0808e1276d3bf196394"
       },
       "ssa_name": "p_model_text_projection_linear1_weight",
       "target": "model.text_projection.linear1.weight"
@@ -480,7 +480,7 @@
       ],
       "source": {
         "kind": "payload",
-        "value_sha256": "fea8bb9a23a719b0293938888c7624079b8688303ff5184e7aac6b0b41306d3a"
+        "value_sha256": "dd0c7fa414a8ec6f221a1c69f68e05518e27330b310549c38c3b8e8765cce7f2"
       },
       "ssa_name": "p_model_text_projection_linear2_weight",
       "target": "model.text_projection.linear2.weight"
@@ -1994,7 +1994,7 @@
       ],
       "source": {
         "kind": "payload",
-        "value_sha256": "9e724503b0abdb74ac7f41b4c1ba74162f11da48af901869857238a5f8a8a031"
+        "value_sha256": "86b1594e21ee0b8b71a5d457f9ce9aca37a0d681cac9f7dc3e23b049fc94766e"
       },
       "ssa_name": "p_model_audio_projection_linear1_weight",
       "target": "model.audio_projection.linear1.weight"
@@ -2029,7 +2029,7 @@
       ],
       "source": {
         "kind": "payload",
-        "value_sha256": "3784dd281c5b95ba9f68d92cae638697a227e8b26da5cae097b220b071c2bf7c"
+        "value_sha256": "e02526215caa61722bee95f1638365902995f6145bae7fbbc510bc1f31712810"
       },
       "ssa_name": "p_model_audio_projection_linear2_weight",
       "target": "model.audio_projection.linear2.weight"
@@ -2050,21 +2050,6 @@
       },
       "ssa_name": "p_model_audio_projection_linear2_bias",
       "target": "model.audio_projection.linear2.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_text_model_lifted_tensor_0",
-      "target": "model.text_model.lifted_tensor_0"
     },
     {
       "dtype": "int64",
@@ -2235,10 +2220,10 @@
   ],
   "counts": {
     "BUFFER": 9,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 118
   },
-  "graph_sha256": "d2f30a5191cd38352aa4254ec1e06876c4b14e5edb6a2f8030c29b847ae1f8c5",
+  "graph_sha256": "24fa9b5a8ec601006e0f1bed0f02a3277b99d53be00d06de00fd52a75dd7253d",
   "module_prefixes": {},
   "schema_version": 1
 }

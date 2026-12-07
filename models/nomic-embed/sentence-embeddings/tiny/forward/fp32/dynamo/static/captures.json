@@ -460,25 +460,10 @@
       "target": "model.layers.1.post_mlp_layernorm.bias"
     },
     {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_0",
-      "target": "model.lifted_tensor_0"
-    },
-    {
       "dtype": "int64",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_1",
+      "payload_name": "tensor_0",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -497,7 +482,7 @@
       "dtype": "int64",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_1",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -516,7 +501,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_3",
+      "payload_name": "tensor_2",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -534,7 +519,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_4",
+      "payload_name": "tensor_3",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -551,10 +536,10 @@
   ],
   "counts": {
     "BUFFER": 4,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 26
   },
-  "graph_sha256": "d0fc631b761e61adee58f78380e72d6bf4bb63c624902d923c43c69b0ca4adbc",
+  "graph_sha256": "da114437757f5f6a806b4a92a2e5e0bf81ff08c813650319443305b766d88e4b",
   "module_prefixes": {},
   "schema_version": 1
 }

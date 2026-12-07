@@ -10,7 +10,7 @@
       "outputs": [
         "predicted_depth"
       ],
-      "outputs_sha256": "af0c72c1fad2d9aac6ed599d0a9a6e149311386ea749f92a0bf3e96faf16ac37"
+      "outputs_sha256": "c9a9409330bfd4c3094d6e9f76b8706aa2659e64f0f91089e855340671cd35a6"
     },
     {
       "id": "case-01",
@@ -21,7 +21,7 @@
       "outputs": [
         "predicted_depth"
       ],
-      "outputs_sha256": "bbae70f8e81db20223b7d232d4abc7275420602147b97a2395eedde603bb34a3"
+      "outputs_sha256": "90962fc9ee20895a3fdc64853473c96b04efe66f3b7e8a3bad40510b06b1552e"
     }
   ],
   "schema_version": 1,

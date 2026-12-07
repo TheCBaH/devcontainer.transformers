@@ -19,7 +19,7 @@
         "present_1_key",
         "present_1_value"
       ],
-      "outputs_sha256": "15f3e1ef6c147a3b2fd5c8c97c4718dc904cfaa0930bd75563bbb885eb0edabc"
+      "outputs_sha256": "8f913986f7fe52700c5f67627682751c4d63fe01f77ba56b752815ef7697d47c"
     },
     {
       "id": "case-01",
@@ -39,7 +39,7 @@
         "present_1_key",
         "present_1_value"
       ],
-      "outputs_sha256": "00e8741ffc987ba7012c8b10ee0dfe169beab4dee717705ac7211d761692040a"
+      "outputs_sha256": "d00d5fc2fe1282b3dc8a62312c9d68359ad0a65883dc43b2a0cdd27652354993"
     }
   ],
   "schema_version": 1,

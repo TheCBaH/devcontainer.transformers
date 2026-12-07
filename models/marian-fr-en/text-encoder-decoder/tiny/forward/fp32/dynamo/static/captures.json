@@ -2247,59 +2247,14 @@
       },
       "ssa_name": "b_model_final_logits_bias",
       "target": "model.final_logits_bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_model_encoder_lifted_tensor_0",
-      "target": "model.model.encoder.lifted_tensor_0"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_model_decoder_lifted_tensor_1",
-      "target": "model.model.decoder.lifted_tensor_1"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_2",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_model_decoder_lifted_tensor_2",
-      "target": "model.model.decoder.lifted_tensor_2"
     }
   ],
   "counts": {
     "BUFFER": 1,
-    "CONSTANT_TENSOR": 3,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 128
   },
-  "graph_sha256": "ec041ff0295f5056da057f802fb2c2075efc313ba3af888fab13bc066e3818dc",
+  "graph_sha256": "0cd25834f48cb6bd5904d325f9394e1fc043a863e6e868aa941d4c3aed5c41df",
   "module_prefixes": {},
   "schema_version": 1
 }

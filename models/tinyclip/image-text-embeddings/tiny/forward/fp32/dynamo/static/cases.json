@@ -15,7 +15,7 @@
         "logits_per_image",
         "logits_per_text"
       ],
-      "outputs_sha256": "62da0b74a30541110baf411d6950ab3abda5c56e3890daf55102f780231eb61f"
+      "outputs_sha256": "c9aca7361ea0b90528a5a4f6118ee476090f0d5fc1d1d424ee5384c438048ecd"
     },
     {
       "id": "case-01",
@@ -31,7 +31,7 @@
         "logits_per_image",
         "logits_per_text"
       ],
-      "outputs_sha256": "b34ae35c764e4e03786f04fbfe5336ee44f4aac29de9c327afbb0483b46ec678"
+      "outputs_sha256": "36e96ec7f3c53bbab35e68309c5f4a73bc13436e20d0224e46681bfc887f6b5f"
     }
   ],
   "schema_version": 1,

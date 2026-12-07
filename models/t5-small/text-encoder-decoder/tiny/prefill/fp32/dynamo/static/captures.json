@@ -522,35 +522,22 @@
       "live": true,
       "payload_name": "tensor_0",
       "referenced": true,
-      "scalar": true,
-      "shape": [],
+      "scalar": false,
+      "shape": [
+        0
+      ],
       "source": {
         "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
-      "ssa_name": "c_model_decoder_lifted_tensor_0",
-      "target": "model.decoder.lifted_tensor_0"
+      "ssa_name": "c_model_decoder_block_0_layer_0_selfattention_lifted_tensor_0",
+      "target": "model.decoder.block.0.layer.0.SelfAttention.lifted_tensor_0"
     },
     {
       "dtype": "float32",
       "kind": "CONSTANT_TENSOR",
       "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_decoder_lifted_tensor_1",
-      "target": "model.decoder.lifted_tensor_1"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_0",
       "referenced": true,
       "scalar": false,
       "shape": [
@@ -560,14 +547,14 @@
         "kind": "payload",
         "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
-      "ssa_name": "c_model_decoder_block_0_layer_0_selfattention_lifted_tensor_2",
-      "target": "model.decoder.block.0.layer.0.SelfAttention.lifted_tensor_2"
+      "ssa_name": "c_model_decoder_block_0_layer_0_selfattention_lifted_tensor_1",
+      "target": "model.decoder.block.0.layer.0.SelfAttention.lifted_tensor_1"
     },
     {
       "dtype": "float32",
       "kind": "CONSTANT_TENSOR",
       "live": true,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_0",
       "referenced": true,
       "scalar": false,
       "shape": [
@@ -577,14 +564,14 @@
         "kind": "payload",
         "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
-      "ssa_name": "c_model_decoder_block_0_layer_0_selfattention_lifted_tensor_3",
-      "target": "model.decoder.block.0.layer.0.SelfAttention.lifted_tensor_3"
+      "ssa_name": "c_model_decoder_block_0_layer_1_encdecattention_lifted_tensor_2",
+      "target": "model.decoder.block.0.layer.1.EncDecAttention.lifted_tensor_2"
     },
     {
       "dtype": "float32",
       "kind": "CONSTANT_TENSOR",
       "live": true,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_0",
       "referenced": true,
       "scalar": false,
       "shape": [
@@ -594,33 +581,16 @@
         "kind": "payload",
         "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
-      "ssa_name": "c_model_decoder_block_0_layer_1_encdecattention_lifted_tensor_4",
-      "target": "model.decoder.block.0.layer.1.EncDecAttention.lifted_tensor_4"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_2",
-      "referenced": true,
-      "scalar": false,
-      "shape": [
-        0
-      ],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "ssa_name": "c_model_decoder_block_0_layer_1_encdecattention_lifted_tensor_5",
-      "target": "model.decoder.block.0.layer.1.EncDecAttention.lifted_tensor_5"
+      "ssa_name": "c_model_decoder_block_0_layer_1_encdecattention_lifted_tensor_3",
+      "target": "model.decoder.block.0.layer.1.EncDecAttention.lifted_tensor_3"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 6,
+    "CONSTANT_TENSOR": 4,
     "PARAMETER": 29
   },
-  "graph_sha256": "a258d0a9060790ddaf251e30ec65ef03256953647bd00cde0e478b578fcdd93d",
+  "graph_sha256": "448f38072b0c5f7b0f241880b47b722fd2936ebd8f7f483b6cbc444466e2a931",
   "module_prefixes": {},
   "schema_version": 1
 }

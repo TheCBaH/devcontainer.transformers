@@ -2565,29 +2565,14 @@
       },
       "ssa_name": "p_model_head_conv3_bias",
       "target": "model.head.conv3.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_backbone_lifted_tensor_0",
-      "target": "model.backbone.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 143
   },
-  "graph_sha256": "dca92ad81507fd1217af7bd94050ccf759f05e39aea7b4e4a0bf3d66ed02952a",
+  "graph_sha256": "5515a1698cd3b14d25ebd5bcc9f093b79c68ace6af7f9ee92edebf825b06e2b3",
   "module_prefixes": {},
   "schema_version": 1
 }

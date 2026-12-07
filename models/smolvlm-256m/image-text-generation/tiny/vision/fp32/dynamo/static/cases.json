@@ -11,7 +11,7 @@
       "outputs": [
         "vision_hidden_states"
       ],
-      "outputs_sha256": "4c5cfc5932ccbe01c11d961c4b2c9508ea7a743610b9087744b9daf5458e1ff9"
+      "outputs_sha256": "c8e8b8ae2452b632f3f5e057cc76c066e98ef9cbdde097c8b04c0183632702da"
     },
     {
       "id": "case-01",
@@ -23,7 +23,7 @@
       "outputs": [
         "vision_hidden_states"
       ],
-      "outputs_sha256": "32e4a49d14a28212dac2e76c3a3109d8a9cb228f0ad13cac44f471964e4d2245"
+      "outputs_sha256": "86bf7a6214796147c1e24a5f838b27ebadb2d549154d1fc5357deb46537d753c"
     }
   ],
   "schema_version": 1,

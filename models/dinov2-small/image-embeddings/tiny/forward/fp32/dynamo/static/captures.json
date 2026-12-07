@@ -751,29 +751,14 @@
       },
       "ssa_name": "p_model_layernorm_bias",
       "target": "model.layernorm.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_0",
-      "target": "model.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 43
   },
-  "graph_sha256": "e35259c4595390d33a4e46c5d1b1c5c4d925711166052e873149d73ef73fdead",
+  "graph_sha256": "46b816f87439815834b0b83038158a1f9f449cb84c4c19074984be804e03f0eb",
   "module_prefixes": {},
   "schema_version": 1
 }

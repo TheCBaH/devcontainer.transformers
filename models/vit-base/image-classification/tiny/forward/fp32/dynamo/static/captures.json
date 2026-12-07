@@ -700,29 +700,14 @@
       },
       "ssa_name": "p_model_classifier_bias",
       "target": "model.classifier.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_vit_lifted_tensor_0",
-      "target": "model.vit.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 40
   },
-  "graph_sha256": "d78c8544a8336fe9e46137076f73cb5feda28d6a59f816d58beca95cc9763d4a",
+  "graph_sha256": "fd5555446bd6a8f7509e662e71dff050b79e8f0b39bae4023628e2e117176420",
   "module_prefixes": {},
   "schema_version": 1
 }

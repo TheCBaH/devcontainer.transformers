@@ -368,25 +368,10 @@
       "target": "text_projection.weight"
     },
     {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_text_model_lifted_tensor_0",
-      "target": "text_model.lifted_tensor_0"
-    },
-    {
       "dtype": "int64",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_1",
+      "payload_name": "tensor_0",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -404,10 +389,10 @@
   ],
   "counts": {
     "BUFFER": 1,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 21
   },
-  "graph_sha256": "f389feb587e6e65bf6be56298af88c2f975680b268181fe4ae243caa2e9fde2c",
+  "graph_sha256": "089d86d463f9cd3c0f30bc1cd9d11f8f484b7269d74c472492a29756657fe5f5",
   "module_prefixes": {},
   "schema_version": 1
 }

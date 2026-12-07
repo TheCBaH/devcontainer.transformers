@@ -26,7 +26,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "bc7975c1d180fdeae3e1dd9c2639dc8886581d10800a556814652775a6d87ea7",
+      "graph_sha256": "c1fa0ccdc71613115a3b2ccd6d6661cb9b133efe3123ce92219bba8005c30a13",
       "status": "verified"
     },
     "prefill": {
@@ -37,7 +37,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "f87bd02001fcb2620f4f40157a73fa248bc0ae42195dea2c766208a1e39d843a",
+      "graph_sha256": "66e95af080a97668ed25501d58e46937e617b81e38db7fe2c7ae954748d6b9d2",
       "status": "verified"
     },
     "vision": {
@@ -48,7 +48,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "b6fc97120051a5253d28f957db699d17aec10676f927f033b7f577e25c7874c4",
+      "graph_sha256": "df1efb2264f48a03a3b089f10a27e2742b42be872c39d37c5f4e97a7b62dba01",
       "status": "verified"
     }
   },
@@ -57,19 +57,19 @@
   "producer": {
     "architecture": "aarch64",
     "core_override": false,
-    "core_revision": "ec594858e9ac79619a2a3e4ba2536945e6975c30",
-    "core_source_sha256": "ba920d4dc0ffce490cd1ac2391144907ff417bbc7abe75437515e0e4468b525d",
+    "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
+    "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
     "device": "cpu",
-    "lock_sha256": "9aa194935d71c862f87b53010a57357fb088e780c879ef23d9aca129f4d11fab",
+    "lock_sha256": "eb99027976fa59e27b284f664fe15f4e0db951e0d81db5661acca6e154cadaa3",
     "python": "3.13.12",
-    "tools_sha256": "5c04fc6dcc4451b35c2255ab00777a89d7b7988b2fc7180f3a2cfff062accba4",
+    "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
     "versions": {
-      "numpy": "2.5.3",
+      "numpy": "2.5.5",
       "pt2-export-core": "0.1.0",
       "safetensors": "0.8.0",
       "torch": "2.13.0+cpu",
       "torchvision": "0.28.0+cpu",
-      "transformers": "5.18.0"
+      "transformers": "5.24.0"
     }
   },
   "schema_version": 1,
@@ -86,7 +86,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "952e5058bb67e8becceb146dde52f483ff2d02db4fcb5823f18e2160d84a407f",
+      "graph_sha256": "900456ad29a9b8cb23d6f4bb6adc41222ee14aa19668132d3c7541253ffed630",
       "rejected_other_histories": 11,
       "status": "verified"
     },
@@ -102,7 +102,7 @@
         "status": "ok",
         "transformers_imported": false
       },
-      "graph_sha256": "725f43cc785e652e1bd3923c14d717b5169057114ba9a4fffed7111dd8c47de4",
+      "graph_sha256": "ac00908b489e1d5833d95682e8d8bf786411c6656775d9576f678a71f67baa76",
       "rejected_other_histories": 11,
       "status": "verified"
     }

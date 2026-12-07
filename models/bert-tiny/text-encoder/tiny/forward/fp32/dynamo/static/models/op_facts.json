@@ -5,7 +5,7 @@
     "aten._to_copy.default": 1,
     "aten.add.Tensor": 10,
     "aten.arange.default": 3,
-    "aten.clone.default": 10,
+    "aten.clone.default": 9,
     "aten.embedding.default": 3,
     "aten.expand.default": 1,
     "aten.ge.Scalar": 1,
@@ -23,10 +23,11 @@
     "aten.transpose.int": 10,
     "aten.unsqueeze.default": 9,
     "aten.view.default": 8,
-    "aten.where.ScalarOther": 1
+    "aten.where.ScalarOther": 1,
+    "aten.zeros.default": 1
   },
   "dialect": "functional",
-  "graph_sha256": "c8853bdf6339c35e70b4983c30682e3e4a163537a48f8db5809bc191c763f585",
+  "graph_sha256": "09ef18949a968b00bd5ea1a9c08da084b37706304178d2fd484ad6162e3b6738",
   "ops": [
     [
       "aten.__and__.Tensor",
@@ -102,15 +103,6 @@
         "out_rank": 4
       },
       2
-    ],
-    [
-      "aten.clone.default",
-      {
-        "memory_format": null,
-        "out_dtype": "f32",
-        "out_rank": 0
-      },
-      1
     ],
     [
       "aten.clone.default",
@@ -395,6 +387,16 @@
         "other": -3.4028234663852886e+38,
         "out_dtype": "f32",
         "out_rank": 4
+      },
+      1
+    ],
+    [
+      "aten.zeros.default",
+      {
+        "dtype": "torch.float32",
+        "out_dtype": "f32",
+        "out_rank": 0,
+        "size": []
       },
       1
     ]

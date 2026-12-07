@@ -250,39 +250,9 @@
     },
     {
       "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_0",
-      "target": "model.lifted_tensor_0"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_lifted_tensor_1",
-      "target": "model.lifted_tensor_1"
-    },
-    {
-      "dtype": "float32",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_2",
+      "payload_name": "tensor_0",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -300,7 +270,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_3",
+      "payload_name": "tensor_1",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -318,7 +288,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": true,
-      "payload_name": "tensor_4",
+      "payload_name": "tensor_2",
       "persistent": false,
       "referenced": true,
       "scalar": false,
@@ -336,7 +306,7 @@
       "dtype": "float32",
       "kind": "BUFFER",
       "live": false,
-      "payload_name": "tensor_5",
+      "payload_name": "tensor_3",
       "persistent": false,
       "referenced": false,
       "scalar": false,
@@ -353,10 +323,10 @@
   ],
   "counts": {
     "BUFFER": 4,
-    "CONSTANT_TENSOR": 2,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 14
   },
-  "graph_sha256": "48710dd7dc6c8a3f15f9112102a5ab1796bb96617d470ea9b3792dc3ff565cf7",
+  "graph_sha256": "9df9f54e8d28e90a9b032c4818306b17f32e17f31e1bdad02cb8b69f00f621f0",
   "module_prefixes": {},
   "schema_version": 1
 }

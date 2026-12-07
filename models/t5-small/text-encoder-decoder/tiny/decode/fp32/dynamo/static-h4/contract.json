@@ -14,7 +14,7 @@
     ],
     "outputs": "tensor_tuple"
   },
-  "config_sha256": "12deeccc749252a35c955441517cc0ecb6a88508e0ffa5b57b8a1e92bda334ea",
+  "config_sha256": "bbad9232eb0e678ea466c2f34897e4ecd544bab3edd87fe44823b7a042136667",
   "dialect": "functional",
   "dynamic_constraints": {},
   "exporter": {
@@ -25,13 +25,13 @@
     "strict": false
   },
   "files": {
-    "captures.json": "3d08139d4a7b1a1cd8ad80ca8ec1d05dab99f5c28aa4fceed29e189d921bdd78",
-    "cases.json": "7245dfb0b9b5925d2db87d9cdee0429633db35d11d4e665a460cfed178022d6c",
-    "data/constants/model_constants_config.json": "fdeff38ca206dae76e970eeea2add5e439e8fd432865ce40b58d72fc6821669e",
+    "captures.json": "6260e1e1baab2e32ef76480f102e0c2246223caa30097ca8bcc6f38c626dc259",
+    "cases.json": "127461b7100af06551b93d9164ecd609dec3c6443ef66208a7a88799f8914d39",
+    "data/constants/model_constants_config.json": "58bca5e7406359229ecf7e24e75dd28b416c0c2c4cc79143af0e417c575bcb2e",
     "data/weights/model_weights_config.json": "c4872d4200d63f8f365907c7560319afda8648bd33c4aa7376e80ef9d34be1f3",
-    "models/model.json": "a1857b4f1896af7197d5f8cc2895221aac836054c1971a4128e16e615ff49730"
+    "models/model.json": "d175aa71065b215495236575b57208eb2fa67e0ec4df19457a9cf3f50dd462f8"
   },
-  "graph_sha256": "a1857b4f1896af7197d5f8cc2895221aac836054c1971a4128e16e615ff49730",
+  "graph_sha256": "d175aa71065b215495236575b57208eb2fa67e0ec4df19457a9cf3f50dd462f8",
   "inputs": [
     {
       "dtype": "int64",
@@ -168,19 +168,19 @@
   "producer": {
     "architecture": "aarch64",
     "core_override": false,
-    "core_revision": "ec594858e9ac79619a2a3e4ba2536945e6975c30",
-    "core_source_sha256": "ba920d4dc0ffce490cd1ac2391144907ff417bbc7abe75437515e0e4468b525d",
+    "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
+    "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
     "device": "cpu",
-    "lock_sha256": "9aa194935d71c862f87b53010a57357fb088e780c879ef23d9aca129f4d11fab",
+    "lock_sha256": "eb99027976fa59e27b284f664fe15f4e0db951e0d81db5661acca6e154cadaa3",
     "python": "3.13.12",
-    "tools_sha256": "5c04fc6dcc4451b35c2255ab00777a89d7b7988b2fc7180f3a2cfff062accba4",
+    "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
     "versions": {
-      "numpy": "2.5.3",
+      "numpy": "2.5.5",
       "pt2-export-core": "0.1.0",
       "safetensors": "0.8.0",
       "torch": "2.13.0+cpu",
       "torchvision": "0.28.0+cpu",
-      "transformers": "5.18.0"
+      "transformers": "5.24.0"
     }
   },
   "recipe_sha256": "e58e94e48e9d9ab8f40841770cf7db43943261e0d5c5195455b8ae2c4ec1ac9e",

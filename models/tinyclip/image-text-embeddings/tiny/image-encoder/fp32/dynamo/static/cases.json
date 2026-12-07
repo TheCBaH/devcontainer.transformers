@@ -10,7 +10,7 @@
       "outputs": [
         "image_features"
       ],
-      "outputs_sha256": "ac125049b1de4010a670f5297ad9b9a76bb33fc26df243a259e07456fffa5dc8"
+      "outputs_sha256": "e4e27508009eca83126ba3583a9775d239990dc337e7b82759c58f69c03f82cc"
     },
     {
       "id": "case-01",
@@ -21,7 +21,7 @@
       "outputs": [
         "image_features"
       ],
-      "outputs_sha256": "a0c6032c756120559fa090d6a30593fec104cb23258f88e1a8d246bccbf52c78"
+      "outputs_sha256": "588ca46f2a28cf5ce407e54c533716042e8b7c841694ca4677559fd916bd78e7"
     }
   ],
   "schema_version": 1,

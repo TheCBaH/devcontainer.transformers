@@ -959,29 +959,14 @@
       },
       "ssa_name": "c_lifted_tensor_3",
       "target": "lifted_tensor_3"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_model_decoder_lifted_tensor_4",
-      "target": "model.model.decoder.lifted_tensor_4"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 5,
+    "CONSTANT_TENSOR": 4,
     "PARAMETER": 51
   },
-  "graph_sha256": "80bc03bbe5432a73b98513b5dd7289848d4de63c36737ce0d58ffc62831b4ad0",
+  "graph_sha256": "1fcb4f3fd45ddeaf4e547067f1c698887416c5755a47529e3d66689d2e06d59d",
   "module_prefixes": {},
   "schema_version": 1
 }

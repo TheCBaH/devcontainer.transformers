@@ -1,24 +1,30 @@
 {
   "counts": {
+    "_operator.eq": 1,
+    "_operator.ge": 3,
+    "_operator.le": 2,
     "aten.__and__.Tensor": 2,
+    "aten._assert_scalar.default": 6,
     "aten._assert_tensor_metadata.default": 18,
+    "aten._is_all_true.default": 1,
     "aten._to_copy.default": 2,
     "aten.add.Tensor": 11,
     "aten.alias.default": 1,
     "aten.arange.default": 4,
     "aten.cat.default": 5,
-    "aten.clone.default": 5,
+    "aten.clone.default": 4,
     "aten.cos.default": 1,
     "aten.embedding.default": 1,
-    "aten.eq.Scalar": 1,
-    "aten.expand.default": 4,
+    "aten.eq.Scalar": 2,
+    "aten.expand.default": 3,
     "aten.index.Tensor": 1,
+    "aten.item.default": 1,
     "aten.le.Tensor": 1,
     "aten.linear.default": 8,
     "aten.masked_scatter.default": 1,
-    "aten.matmul.default": 3,
+    "aten.matmul.default": 2,
     "aten.mean.dim": 3,
-    "aten.mul.Tensor": 14,
+    "aten.mul.Tensor": 16,
     "aten.neg.default": 2,
     "aten.new_ones.default": 1,
     "aten.pow.Tensor_Scalar": 3,
@@ -27,13 +33,16 @@
     "aten.sin.default": 1,
     "aten.slice.Tensor": 4,
     "aten.softmax.int": 1,
-    "aten.transpose.int": 6,
-    "aten.unsqueeze.default": 18,
+    "aten.sum.default": 1,
+    "aten.transpose.int": 5,
+    "aten.unsqueeze.default": 16,
     "aten.view.default": 6,
-    "aten.where.ScalarOther": 1
+    "aten.where.ScalarOther": 1,
+    "aten.zeros.default": 1,
+    "torch.sym_ite": 2
   },
   "dialect": "functional",
-  "graph_sha256": "f87bd02001fcb2620f4f40157a73fa248bc0ae42195dea2c766208a1e39d843a",
+  "graph_sha256": "66e95af080a97668ed25501d58e46937e617b81e38db7fe2c7ae954748d6b9d2",
   "ops": [
     [
       "aten.__and__.Tensor",
@@ -42,6 +51,62 @@
         "out_rank": 4
       },
       2
+    ],
+    [
+      "aten._assert_scalar.default",
+      {
+        "assert_msg": "Runtime assertion failed for expression 1 <= Piecewise((1, Eq(u2, 1)), (0, True)) on node 'ge_2'",
+        "self": "ge_2"
+      },
+      1
+    ],
+    [
+      "aten._assert_scalar.default",
+      {
+        "assert_msg": "Runtime assertion failed for expression Eq(Piecewise((1, Eq(u2, 1)), (0, True)), 1) on node 'eq_3'",
+        "self": "eq_3"
+      },
+      1
+    ],
+    [
+      "aten._assert_scalar.default",
+      {
+        "assert_msg": "Runtime assertion failed for expression u0 <= 1 on node 'le_1'",
+        "self": "le"
+      },
+      1
+    ],
+    [
+      "aten._assert_scalar.default",
+      {
+        "assert_msg": "Runtime assertion failed for expression u0 >= 1 on node 'ge'",
+        "self": "ge"
+      },
+      1
+    ],
+    [
+      "aten._assert_scalar.default",
+      {
+        "assert_msg": "Runtime assertion failed for expression u2 <= 1 on node 'le_2'",
+        "self": "le_2"
+      },
+      1
+    ],
+    [
+      "aten._assert_scalar.default",
+      {
+        "assert_msg": "Runtime assertion failed for expression u2 >= 0 on node 'ge_1'",
+        "self": "ge_1"
+      },
+      1
+    ],
+    [
+      "aten._is_all_true.default",
+      {
+        "out_dtype": "bool",
+        "out_rank": 0
+      },
+      1
     ],
     [
       "aten._to_copy.default",
@@ -161,15 +226,6 @@
       {
         "memory_format": null,
         "out_dtype": "f32",
-        "out_rank": 0
-      },
-      1
-    ],
-    [
-      "aten.clone.default",
-      {
-        "memory_format": null,
-        "out_dtype": "f32",
         "out_rank": 1
       },
       2
@@ -212,6 +268,15 @@
       1
     ],
     [
+      "aten.eq.Scalar",
+      {
+        "other": 256,
+        "out_dtype": "bool",
+        "out_rank": 0
+      },
+      1
+    ],
+    [
       "aten.expand.default",
       {
         "implicit": false,
@@ -222,20 +287,6 @@
           -1,
           11,
           11
-        ]
-      },
-      1
-    ],
-    [
-      "aten.expand.default",
-      {
-        "implicit": false,
-        "out_dtype": "f32",
-        "out_rank": 3,
-        "size": [
-          1,
-          -1,
-          1
         ]
       },
       1
@@ -265,6 +316,11 @@
       1
     ],
     [
+      "aten.item.default",
+      {},
+      1
+    ],
+    [
       "aten.le.Tensor",
       {
         "out_dtype": "bool",
@@ -282,14 +338,6 @@
     ],
     [
       "aten.masked_scatter.default",
-      {
-        "out_dtype": "f32",
-        "out_rank": 3
-      },
-      1
-    ],
-    [
-      "aten.matmul.default",
       {
         "out_dtype": "f32",
         "out_rank": 3
@@ -323,7 +371,7 @@
         "out_dtype": "f32",
         "out_rank": 3
       },
-      9
+      10
     ],
     [
       "aten.mul.Tensor",
@@ -332,6 +380,14 @@
         "out_rank": 4
       },
       5
+    ],
+    [
+      "aten.mul.Tensor",
+      {
+        "out_dtype": "i64",
+        "out_rank": 0
+      },
+      1
     ],
     [
       "aten.neg.default",
@@ -419,12 +475,11 @@
       1
     ],
     [
-      "aten.transpose.int",
+      "aten.sum.default",
       {
-        "dim0": 1,
-        "dim1": 2,
-        "out_dtype": "f32",
-        "out_rank": 3
+        "dtype": null,
+        "out_dtype": "i64",
+        "out_rank": 0
       },
       1
     ],
@@ -461,15 +516,6 @@
       "aten.unsqueeze.default",
       {
         "dim": 0,
-        "out_dtype": "f32",
-        "out_rank": 2
-      },
-      1
-    ],
-    [
-      "aten.unsqueeze.default",
-      {
-        "dim": 0,
         "out_dtype": "i64",
         "out_rank": 2
       },
@@ -500,16 +546,7 @@
         "out_dtype": "i64",
         "out_rank": 3
       },
-      3
-    ],
-    [
-      "aten.unsqueeze.default",
-      {
-        "dim": 2,
-        "out_dtype": "f32",
-        "out_rank": 3
-      },
-      1
+      2
     ],
     [
       "aten.unsqueeze.default",
@@ -527,7 +564,7 @@
         "out_dtype": "i64",
         "out_rank": 3
       },
-      1
+      2
     ],
     [
       "aten.unsqueeze.default",
@@ -594,6 +631,16 @@
         "other": -3.4028234663852886e+38,
         "out_dtype": "f32",
         "out_rank": 4
+      },
+      1
+    ],
+    [
+      "aten.zeros.default",
+      {
+        "dtype": "torch.float32",
+        "out_dtype": "f32",
+        "out_rank": 0,
+        "size": []
       },
       1
     ]

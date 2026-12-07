@@ -9,7 +9,7 @@
     ],
     "outputs": "tensor_tuple"
   },
-  "config_sha256": "614739510bafb129b36d716c28bdaad87bbf9c8e48e1baac599265c39e2399f7",
+  "config_sha256": "7ce0a62e9d911d348879370b21b29b8f1a9b4ee7e84c4c8121d90ca844290b49",
   "dialect": "functional",
   "dynamic_constraints": {},
   "exporter": {
@@ -21,7 +21,7 @@
   },
   "files": {
     "captures.json": "4d32a966a72d6f6aa2b0f27234a348c4490d73bd4f9d34a1196d2862f326d326",
-    "cases.json": "95134e2079636ad209db078a72b239f3acc2c38c743e48db4f9c92c4ea564fb9",
+    "cases.json": "2f422e3c1ffe165fb080956d932acc1f6d50a9d3671d2b8f08bb47586288f0e2",
     "data/constants/model_constants_config.json": "65d03bbad65e3dea69e6ee49d647c46718ea0cae617aa3d65b257409c3365079",
     "data/weights/model_weights_config.json": "1a35db91e59d67383d2c331ffdae5447dd1f101f4775ab43d5a1a02e9b2f88ce",
     "models/model.json": "3053221050d796732e5e1202579bb0932aacdfb5ba3b84586cfce5e555de8560"
@@ -90,19 +90,19 @@
   "producer": {
     "architecture": "aarch64",
     "core_override": false,
-    "core_revision": "ec594858e9ac79619a2a3e4ba2536945e6975c30",
-    "core_source_sha256": "ba920d4dc0ffce490cd1ac2391144907ff417bbc7abe75437515e0e4468b525d",
+    "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
+    "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
     "device": "cpu",
-    "lock_sha256": "9aa194935d71c862f87b53010a57357fb088e780c879ef23d9aca129f4d11fab",
+    "lock_sha256": "eb99027976fa59e27b284f664fe15f4e0db951e0d81db5661acca6e154cadaa3",
     "python": "3.13.12",
-    "tools_sha256": "5c04fc6dcc4451b35c2255ab00777a89d7b7988b2fc7180f3a2cfff062accba4",
+    "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
     "versions": {
-      "numpy": "2.5.3",
+      "numpy": "2.5.5",
       "pt2-export-core": "0.1.0",
       "safetensors": "0.8.0",
       "torch": "2.13.0+cpu",
       "torchvision": "0.28.0+cpu",
-      "transformers": "5.18.0"
+      "transformers": "5.24.0"
     }
   },
   "recipe_sha256": "35d8fff1a43f7cacaa27b7543a70752a335b481eff4341d3ea7c7b238f2948b2",

@@ -367,29 +367,14 @@
       },
       "ssa_name": "p_encoder_post_layernorm_bias",
       "target": "encoder.post_layernorm.bias"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_0",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_encoder_lifted_tensor_0",
-      "target": "encoder.lifted_tensor_0"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 1,
+    "CONSTANT_TENSOR": 0,
     "PARAMETER": 21
   },
-  "graph_sha256": "b6fc97120051a5253d28f957db699d17aec10676f927f033b7f577e25c7874c4",
+  "graph_sha256": "df1efb2264f48a03a3b089f10a27e2742b42be872c39d37c5f4e97a7b62dba01",
   "module_prefixes": {
     "encoder.": "model.vision_model."
   },

@@ -8,13 +8,13 @@
         "attention_mask",
         "image_features"
       ],
-      "inputs_sha256": "dd7b84c2bed5d3f6a59a4a6b3bd4a2c95258b02813123692b62f0e99ad0d769b",
+      "inputs_sha256": "b1997ba922fe14cac65005ea0c91dc5212b624c7fa917afc4a1c6ef0500d48a6",
       "outputs": [
         "logits",
         "present_0_key",
         "present_0_value"
       ],
-      "outputs_sha256": "f825b753315dc5453c62ac829f2d00faf1da1be454355d08e70659e2f4ee98e4"
+      "outputs_sha256": "3a424bc5c8c59bc3dd5e9b1a7dc625a99921e36d8f76674f3ffc49e9855ae353"
     },
     {
       "id": "case-01",
@@ -23,13 +23,13 @@
         "attention_mask",
         "image_features"
       ],
-      "inputs_sha256": "ea7c0df3c0df30ac9ac55c6be3a94e4811c592edd40c30f6f058d025c32fcfa1",
+      "inputs_sha256": "5a713280893367957a099aa4abb6134af37a433d5358fdbdb2a3dd56c0bb7c13",
       "outputs": [
         "logits",
         "present_0_key",
         "present_0_value"
       ],
-      "outputs_sha256": "4bb47680f4d73451d99f3f51e22cd8ea69c4ee1e6f2391e916869d2014548605"
+      "outputs_sha256": "a0204ea2ba26ccfadf94615086d2435498f288fae36025abc7ff3d2b95c7add2"
     }
   ],
   "schema_version": 1,

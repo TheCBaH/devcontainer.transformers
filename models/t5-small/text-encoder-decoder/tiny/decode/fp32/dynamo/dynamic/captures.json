@@ -583,44 +583,14 @@
       },
       "ssa_name": "c_lifted_tensor_3",
       "target": "lifted_tensor_3"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_1",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_decoder_lifted_tensor_4",
-      "target": "model.decoder.lifted_tensor_4"
-    },
-    {
-      "dtype": "float32",
-      "kind": "CONSTANT_TENSOR",
-      "live": true,
-      "payload_name": "tensor_2",
-      "referenced": true,
-      "scalar": true,
-      "shape": [],
-      "source": {
-        "kind": "payload",
-        "value_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
-      },
-      "ssa_name": "c_model_decoder_lifted_tensor_5",
-      "target": "model.decoder.lifted_tensor_5"
     }
   ],
   "counts": {
     "BUFFER": 0,
-    "CONSTANT_TENSOR": 6,
+    "CONSTANT_TENSOR": 4,
     "PARAMETER": 29
   },
-  "graph_sha256": "9ab3f5def57791afe87411a6d4bffcbd5922156c983a80e07db77819b5aa1fa6",
+  "graph_sha256": "99a555fd258ba0c5c71fe2c9d8eee19a3b0ce2864af0e2a5dc323a3c74ccf3fc",
   "module_prefixes": {},
   "schema_version": 1
 }

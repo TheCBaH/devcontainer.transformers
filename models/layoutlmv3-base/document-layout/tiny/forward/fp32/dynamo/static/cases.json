@@ -13,7 +13,7 @@
       "outputs": [
         "last_hidden_state"
       ],
-      "outputs_sha256": "ee88be961bc42e63318956967e47fa2cc340b64699f8d01497707045db5d0004"
+      "outputs_sha256": "fd0d4915ebb48097a24051606cac513f3c90f9e5224ad766b71e5596ed08c8af"
     },
     {
       "id": "case-01",
@@ -27,7 +27,7 @@
       "outputs": [
         "last_hidden_state"
       ],
-      "outputs_sha256": "c6cab2c957e3dafc3ce7f341aba53d8354d21ed9469790f2e00c572956fed83c"
+      "outputs_sha256": "228cad353d40c7327476c042eda5ec8d0a27c7f30cda1ebf7cb86d8ab3310454"
     }
   ],
   "schema_version": 1,

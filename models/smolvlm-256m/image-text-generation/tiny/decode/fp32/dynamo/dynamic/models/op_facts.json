@@ -11,16 +11,16 @@
     "aten.alias.default": 1,
     "aten.arange.default": 4,
     "aten.cat.default": 7,
-    "aten.clone.default": 4,
+    "aten.clone.default": 3,
     "aten.cos.default": 1,
     "aten.embedding.default": 1,
-    "aten.expand.default": 4,
+    "aten.expand.default": 3,
     "aten.index.Tensor": 1,
     "aten.le.Tensor": 1,
     "aten.linear.default": 8,
-    "aten.matmul.default": 3,
+    "aten.matmul.default": 2,
     "aten.mean.dim": 3,
-    "aten.mul.Tensor": 14,
+    "aten.mul.Tensor": 15,
     "aten.neg.default": 2,
     "aten.new_ones.default": 1,
     "aten.pow.Tensor_Scalar": 3,
@@ -30,13 +30,14 @@
     "aten.slice.Tensor": 4,
     "aten.softmax.int": 1,
     "aten.sym_size.int": 4,
-    "aten.transpose.int": 6,
-    "aten.unsqueeze.default": 17,
+    "aten.transpose.int": 5,
+    "aten.unsqueeze.default": 15,
     "aten.view.default": 6,
-    "aten.where.ScalarOther": 1
+    "aten.where.ScalarOther": 1,
+    "aten.zeros.default": 1
   },
   "dialect": "functional",
-  "graph_sha256": "bc7975c1d180fdeae3e1dd9c2639dc8886581d10800a556814652775a6d87ea7",
+  "graph_sha256": "c1fa0ccdc71613115a3b2ccd6d6661cb9b133efe3123ce92219bba8005c30a13",
   "ops": [
     [
       "aten.__and__.Tensor",
@@ -187,15 +188,6 @@
       {
         "memory_format": null,
         "out_dtype": "f32",
-        "out_rank": 0
-      },
-      1
-    ],
-    [
-      "aten.clone.default",
-      {
-        "memory_format": null,
-        "out_dtype": "f32",
         "out_rank": 1
       },
       2
@@ -250,20 +242,6 @@
       {
         "implicit": false,
         "out_dtype": "f32",
-        "out_rank": 3,
-        "size": [
-          1,
-          -1,
-          1
-        ]
-      },
-      1
-    ],
-    [
-      "aten.expand.default",
-      {
-        "implicit": false,
-        "out_dtype": "f32",
         "out_rank": 5,
         "size": [
           1,
@@ -305,14 +283,6 @@
       "aten.matmul.default",
       {
         "out_dtype": "f32",
-        "out_rank": 3
-      },
-      1
-    ],
-    [
-      "aten.matmul.default",
-      {
-        "out_dtype": "f32",
         "out_rank": 4
       },
       2
@@ -336,7 +306,7 @@
         "out_dtype": "f32",
         "out_rank": 3
       },
-      9
+      10
     ],
     [
       "aten.mul.Tensor",
@@ -451,16 +421,6 @@
         "dim0": 1,
         "dim1": 2,
         "out_dtype": "f32",
-        "out_rank": 3
-      },
-      1
-    ],
-    [
-      "aten.transpose.int",
-      {
-        "dim0": 1,
-        "dim1": 2,
-        "out_dtype": "f32",
         "out_rank": 4
       },
       4
@@ -479,15 +439,6 @@
       "aten.unsqueeze.default",
       {
         "dim": 0,
-        "out_dtype": "f32",
-        "out_rank": 2
-      },
-      1
-    ],
-    [
-      "aten.unsqueeze.default",
-      {
-        "dim": 0,
         "out_dtype": "i64",
         "out_rank": 2
       },
@@ -518,16 +469,7 @@
         "out_dtype": "i64",
         "out_rank": 3
       },
-      3
-    ],
-    [
-      "aten.unsqueeze.default",
-      {
-        "dim": 2,
-        "out_dtype": "f32",
-        "out_rank": 3
-      },
-      1
+      2
     ],
     [
       "aten.unsqueeze.default",
@@ -545,7 +487,7 @@
         "out_dtype": "i64",
         "out_rank": 3
       },
-      1
+      2
     ],
     [
       "aten.unsqueeze.default",
@@ -614,6 +556,16 @@
         "other": -3.4028234663852886e+38,
         "out_dtype": "f32",
         "out_rank": 4
+      },
+      1
+    ],
+    [
+      "aten.zeros.default",
+      {
+        "dtype": "torch.float32",
+        "out_dtype": "f32",
+        "out_rank": 0,
+        "size": []
       },
       1
     ]

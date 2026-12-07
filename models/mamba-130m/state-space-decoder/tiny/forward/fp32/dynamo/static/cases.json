@@ -11,7 +11,7 @@
       "outputs": [
         "logits"
       ],
-      "outputs_sha256": "d810cfe1df1d3fb2bde04d8b7683ddacc7942db6586db630df95ba8be2716b96"
+      "outputs_sha256": "2add2899c74d2ca6d77088a6d3ffa124b8162afc42fb7fab7db3e35dd07f359a"
     },
     {
       "id": "case-01",
@@ -23,7 +23,7 @@
       "outputs": [
         "logits"
       ],
-      "outputs_sha256": "70252f29d77c67ec4cfbf7d3802353fc031f475ba204e2c905a9ca5e4181024e"
+      "outputs_sha256": "5e604008b0911e63149c9aa3c91cf89bb6b9c1992187b0c623d24d95065fcb6f"
     }
   ],
   "schema_version": 1,
