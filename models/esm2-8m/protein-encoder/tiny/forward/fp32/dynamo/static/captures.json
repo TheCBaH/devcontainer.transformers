@@ -713,8 +713,8 @@
         "kind": "payload",
         "value_sha256": "47d9d469d9542448dfc243a68cae17ace015ae732f96bd482e886c1a969cf97c"
       },
-      "ssa_name": "b_model_rotary_embeddings_inv_freq",
-      "target": "model.rotary_embeddings.inv_freq"
+      "ssa_name": "b_model_rotary_emb_inv_freq",
+      "target": "model.rotary_emb.inv_freq"
     }
   ],
   "counts": {
@@ -722,7 +722,7 @@
     "CONSTANT_TENSOR": 0,
     "PARAMETER": 39
   },
-  "graph_sha256": "c4409a84f6621590ba9a2955b104e954b34aaaeb689303f3b8f372ff164e637f",
+  "graph_sha256": "d705f7fdb011e7ebc56f3870ecb1e7d2c1859ddafdf8ad2b323384d78f34da93",
   "module_prefixes": {},
   "schema_version": 1
 }

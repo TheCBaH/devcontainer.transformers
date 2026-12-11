@@ -22,7 +22,7 @@ The operator catalog in [ops-func.md](ops-func.md) describes the core forward po
 | [`esm2-8m/protein-encoder/tiny/forward/fp32/dynamo/static`](models/esm2-8m/protein-encoder/tiny/forward/fp32/dynamo/static/models/model.json) | 182 | 0 | — |
 | [`gpt2/text-decoder/tiny/forward/fp32/dynamo/static`](models/gpt2/text-decoder/tiny/forward/fp32/dynamo/static/models/model.json) | 128 | 0 | — |
 | [`layoutlmv3-base/document-layout/tiny/forward/fp32/dynamo/static`](models/layoutlmv3-base/document-layout/tiny/forward/fp32/dynamo/static/models/model.json) | 233 | 0 | — |
-| [`mamba-130m/state-space-decoder/tiny/forward/fp32/dynamo/static`](models/mamba-130m/state-space-decoder/tiny/forward/fp32/dynamo/static/models/model.json) | 226 | 0 | — |
+| [`mamba-130m/state-space-decoder/tiny/forward/fp32/dynamo/static`](models/mamba-130m/state-space-decoder/tiny/forward/fp32/dynamo/static/models/model.json) | 233 | 0 | — |
 | [`marian-fr-en/text-encoder-decoder/tiny/forward/fp32/dynamo/static`](models/marian-fr-en/text-encoder-decoder/tiny/forward/fp32/dynamo/static/models/model.json) | 326 | 0 | — |
 | [`minilm-l6-v2/sentence-embeddings/tiny/forward/fp32/dynamo/static`](models/minilm-l6-v2/sentence-embeddings/tiny/forward/fp32/dynamo/static/models/model.json) | 104 | 0 | — |
 | [`mobilevit-xxs/image-classification/tiny/forward/fp32/dynamo/static`](models/mobilevit-xxs/image-classification/tiny/forward/fp32/dynamo/static/models/model.json) | 394 | 0 | — |

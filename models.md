@@ -18,7 +18,7 @@ CPU eager attention; policies: dynamo; dtypes: fp32; strict=False, no caches, fu
 | esm2-8m | protein-encoder | 19273 | 0.074 | 183 / 158 / 217 | ok |
 | gpt2 | text-decoder | 31616 | 0.121 | 129 / 122 / 146 | ok |
 | layoutlmv3-base | document-layout | 64928 | 0.248 | 210 / 213 / 242 | ok |
-| mamba-130m | state-space-decoder | 223808 | 0.854 | 226 / 191 / 316 | ok |
+| mamba-130m | state-space-decoder | 223808 | 0.854 | 236 / 197 / 322 | ok |
 | marian-fr-en | text-encoder-decoder | 72288 | 0.276 | 335 / 317 / 548 | ok |
 | minilm-l6-v2 | sentence-embeddings | 24416 | 0.093 | 109 / 100 / 157 | ok |
 | mobilevit-xxs | image-classification | 1272024 | 4.852 | 386 / 394 / 708 | ok |

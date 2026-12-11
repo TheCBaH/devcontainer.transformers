@@ -7,7 +7,7 @@
     ],
     "outputs": "tensor_tuple"
   },
-  "config_sha256": "731737ffd9b0ece6faa305b101202529d0eee7302096797900b2032b114da542",
+  "config_sha256": "60f6b59964634e4a337f246f2eeac0deb07fecf67ec79f830b6654694276b87c",
   "dialect": "functional",
   "dynamic_constraints": {},
   "exporter": {
@@ -60,7 +60,7 @@
     "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
     "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
     "device": "cpu",
-    "lock_sha256": "eb99027976fa59e27b284f664fe15f4e0db951e0d81db5661acca6e154cadaa3",
+    "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
     "python": "3.13.12",
     "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
     "versions": {
@@ -69,7 +69,7 @@
       "safetensors": "0.8.0",
       "torch": "2.13.0+cpu",
       "torchvision": "0.28.0+cpu",
-      "transformers": "5.24.0"
+      "transformers": "5.26.0"
     }
   },
   "recipe_sha256": "e14bba9ac10269efa3aa4e514397e5b622e6d75dfc141f5bc3fa01355d7192a7",

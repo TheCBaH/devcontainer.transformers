@@ -5,8 +5,8 @@ selection:
   release_max_weight_mb: 64
   candidate_count: 37
   selected_count: 35
-  covered_units: 1517
-  total_units: 1517
+  covered_units: 1521
+  total_units: 1521
   uncovered_units: []
   mandatory_categories:
   - audio-classification
@@ -125,7 +125,7 @@ models:
   mamba-130m:
     artifact_id: mamba-130m/state-space-decoder/tiny/forward/fp32/dynamo/static
     category: state-space-decoder
-    nodes: 191
+    nodes: 197
     weight_bytes: 895232
     phase: include
   owlv2-base:

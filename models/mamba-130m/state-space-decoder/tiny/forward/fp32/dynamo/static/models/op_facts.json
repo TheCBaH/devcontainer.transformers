@@ -1,8 +1,9 @@
 {
   "counts": {
-    "aten._assert_tensor_metadata.default": 35,
+    "aten._assert_tensor_metadata.default": 36,
     "aten.add.Tensor": 21,
     "aten.alias.default": 1,
+    "aten.cat.default": 1,
     "aten.conv1d.default": 1,
     "aten.embedding.default": 1,
     "aten.exp.default": 2,
@@ -15,7 +16,7 @@
     "aten.rsqrt.default": 2,
     "aten.select.int": 64,
     "aten.silu.default": 2,
-    "aten.slice.Tensor": 1,
+    "aten.slice.Tensor": 6,
     "aten.softplus.default": 1,
     "aten.split.Tensor": 1,
     "aten.split_with_sizes.default": 1,
@@ -26,7 +27,7 @@
     "aten.zeros.default": 1
   },
   "dialect": "functional",
-  "graph_sha256": "86ff963c2613a8698f40b44f574b1192c940da82c6c43278f8901e7469258fed",
+  "graph_sha256": "63d2983b91d786cba189e5e624fc6466944d5ae181a7ade5066b7e6387d84f30",
   "ops": [
     [
       "aten.add.Tensor",
@@ -40,6 +41,15 @@
     [
       "aten.alias.default",
       {
+        "out_dtype": "f32",
+        "out_rank": 3
+      },
+      1
+    ],
+    [
+      "aten.cat.default",
+      {
+        "dim": 2,
         "out_dtype": "f32",
         "out_rank": 3
       },
@@ -505,6 +515,18 @@
     [
       "aten.slice.Tensor",
       {
+        "dim": 1,
+        "end": 16,
+        "out_dtype": "f32",
+        "out_rank": 3,
+        "start": 0,
+        "step": 1
+      },
+      2
+    ],
+    [
+      "aten.slice.Tensor",
+      {
         "dim": 2,
         "end": 16,
         "out_dtype": "f32",
@@ -512,7 +534,7 @@
         "start": 0,
         "step": 1
       },
-      1
+      4
     ],
     [
       "aten.softplus.default",

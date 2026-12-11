@@ -8,7 +8,7 @@
     ],
     "outputs": "tensor_tuple"
   },
-  "config_sha256": "3b57c5a0551edd877ab12668255d6c4a80fa41ba6156d379a85de85960897619",
+  "config_sha256": "b0ad714fe8eed091765b86b0ea1519ad096319ded150f03527fcf102a9e97598",
   "dialect": "functional",
   "dynamic_constraints": {},
   "exporter": {
@@ -19,13 +19,13 @@
     "strict": false
   },
   "files": {
-    "captures.json": "b46ac9fd66c7adeafb7ecb196454a6818b6dc8e0bd82fb40d6c4ba7ece7edb3f",
+    "captures.json": "a999d543e743948a420a5cef1fe323633e34fa79f039eb2598819e59f665515e",
     "cases.json": "34be241eb6c9ef7034cbf36d26a2c7185cb3f214a68e542b9b05ad8f18db22f7",
     "data/constants/model_constants_config.json": "2afe5d9d39a34dcfcf374a85f53d8bbad36c44c99b90e8d778286a166af9e778",
-    "data/weights/model_weights_config.json": "0f42af331ae0e6e11d408eccfcec07e15a797643990414c03bee86594438759a",
-    "models/model.json": "c4409a84f6621590ba9a2955b104e954b34aaaeb689303f3b8f372ff164e637f"
+    "data/weights/model_weights_config.json": "e99549d917b59ddc8869e551fd1dbbae2b64339d086702839e4fe7c309c3a916",
+    "models/model.json": "d705f7fdb011e7ebc56f3870ecb1e7d2c1859ddafdf8ad2b323384d78f34da93"
   },
-  "graph_sha256": "c4409a84f6621590ba9a2955b104e954b34aaaeb689303f3b8f372ff164e637f",
+  "graph_sha256": "d705f7fdb011e7ebc56f3870ecb1e7d2c1859ddafdf8ad2b323384d78f34da93",
   "inputs": [
     {
       "dtype": "int64",
@@ -76,7 +76,7 @@
     "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
     "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
     "device": "cpu",
-    "lock_sha256": "eb99027976fa59e27b284f664fe15f4e0db951e0d81db5661acca6e154cadaa3",
+    "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
     "python": "3.13.12",
     "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
     "versions": {
@@ -85,7 +85,7 @@
       "safetensors": "0.8.0",
       "torch": "2.13.0+cpu",
       "torchvision": "0.28.0+cpu",
-      "transformers": "5.24.0"
+      "transformers": "5.26.0"
     }
   },
   "recipe_sha256": "ed6ab40cf6d90ada6ff65eafb9c49f9f3b68077247dcff78b0af50c6b16e798f",
