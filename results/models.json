@@ -4,7 +4,7 @@
     "albert-base": {
       "artifact_id": "albert-base/text-encoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder",
-      "config_sha256": "2e8c54e8b8a6f5d4e671249afef0cdeb2dcc26a237660647c79db67b7fae715e",
+      "config_sha256": "5d1d48711c2989dcbe2da4879e7af9716fd8fae3543fd61a2b88e71d7507d91a",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -1449,7 +1449,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -1458,11 +1458,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "bc9b8b4c18c149d4db72437ff52c9f02d642f482e0f1a8092bb903e92f0af03d",
-      "resume_key": "1363ad40202a5d563e2b5e71b49d23f5a6fed5e8e99a510420c93700064e9e19",
+      "resume_key": "f1d196530d7c70eb99a7da8116cd5731a562d5184a5568d4a01af84f0a965ae4",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -1505,7 +1505,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "caeb62e4d83f4c25a843cedd89db87cda76cb2ee1c9cb1390e13d08040f9208c",
+      "source_key": "8f2ac74afee002ac309cae15f2d1f23e13ece365753b76d0f2bd7a603366608b",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -1557,7 +1557,7 @@
     "ast-audioset": {
       "artifact_id": "ast-audioset/audio-classification/tiny/forward/fp32/dynamo/static",
       "category": "audio-classification",
-      "config_sha256": "2a588a30ade426b7e9d822cf35d7a76ba668667c1f13cc16b38f5cd45786a02a",
+      "config_sha256": "314f76ca059525c94f99521aa6663a8ef46be97d117833866b465e1e7eed54c0",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -2956,7 +2956,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -2965,11 +2965,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "44fd6bdd17abd8da67403e5513a14ddaf9d212ff801a7798962df4e1f231911e",
-      "resume_key": "8030eaae09aeb6ac14ed667ee945f113a29ef272668af7eb382dc35f060d09e8",
+      "resume_key": "686dd519c7d5a3eba4751c31ba81f57f1b883c5ed2dbf23f86efb92ed162a74b",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
@@ -3008,7 +3008,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "55fede2ed38d9bb25bae66184354fa89efcc8f464bd15048e7779d2bdc67441d",
+      "source_key": "3c128b0d4baddf6eeff4ebc852dc148155facfc4534a69dd1c474912f0c29e2c",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -3060,7 +3060,7 @@
     "bart-base": {
       "artifact_id": "bart-base/text-encoder-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder-decoder",
-      "config_sha256": "80389351c715286d35c79a9cdfd0aeef3e3301f8f33c4c02872cb034def1e776",
+      "config_sha256": "afb9ef7024b1e14ae80a81e24bed409d6e0565220eaef3a5fe411ff17e71bd20",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -4911,7 +4911,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -4920,11 +4920,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "59c652d7ac5a6e45392efd800c3f4b7ef7cd89f5ef2e7d9b2a4b4fd8c935ba05",
-      "resume_key": "7a0083fd8904e8275f563d981b42a1ab033dee62afb604416ffdd57db78126f8",
+      "resume_key": "25a75af5dcc9a442fde0731ebf10b0c453efb8bd586ee2a45a61ddb3b4e282df",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -4968,7 +4968,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "a144a924b5fbbf0ed7c67957cd61c91ee01e49e4771103e0ef22291c1fd8cd10",
+      "source_key": "36067890a5f979934ef75f5b7ab1b5f359866fb4fd4565622ec503c19ee05a43",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -5020,7 +5020,7 @@
     "bert-tiny": {
       "artifact_id": "bert-tiny/text-encoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder",
-      "config_sha256": "df136c27507034401b276c2d1066a80b7b07e5ffc23150c389971cdd533eedaf",
+      "config_sha256": "ab92fb5e5a06172e3e2a5a22aba9905adf059103db4c3fbd64958c28fec3e964",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -6367,7 +6367,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -6376,11 +6376,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "bc9b8b4c18c149d4db72437ff52c9f02d642f482e0f1a8092bb903e92f0af03d",
-      "resume_key": "056f92820de0f4eebc70747cef2497578c74a43301b93966238f60d06e5f6e60",
+      "resume_key": "37677a6c23dac7741578ae65179c369bc09b5307a123e9075cc308be2beb96cd",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -6423,7 +6423,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "c3ef3aa66b21b8f832f6438eb55baa5b364f1a77ca03ff2316281d2f9a5d6148",
+      "source_key": "590cee430717c46d2ed33c4f20914d271411dfa7d36dc3ae2503b5ce18686d66",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -6475,7 +6475,7 @@
     "clap-htsat": {
       "artifact_id": "clap-htsat/audio-text-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "audio-text-embeddings",
-      "config_sha256": "fd895940a1886532a9f0bf8f83d0bb66cdc080ff45f348fabad6225162e2350f",
+      "config_sha256": "5e38622578fcda8b1e68b055a393e98b21b5bdb87d12bed2b78d3d86b6bf12f4",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -11979,7 +11979,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -11988,11 +11988,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "fd6b8e228ec057622a9bf812b4b14ca7a13d3a03435f99d727d299d573aba755",
-      "resume_key": "60dd3975d014b04696088c98503dfd5de0130e63ddd2520a26c8d30bf475a7ae",
+      "resume_key": "8a17bf83c896cca835ab6fee61b5c816829fc097b7fdfbcb08f65c74cf8727d8",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._native_batch_norm_legit_no_training.default": "_native_batch_norm_legit_no_training(Tensor input, Tensor? weight, Tensor? bias, Tensor running_mean, Tensor running_var, float momentum, float eps) -> (Tensor, Tensor, Tensor)",
@@ -12061,7 +12061,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "697c9c57aafc0a252eeb469aa1de4df7acf33f2f767a447644bf044c73f9c8ba",
+      "source_key": "80f7d38111e43091a9fcd2b8b179a3b2001ca1baec3fd7f4e48e794931d71293",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -12113,7 +12113,7 @@
     "convnextv2-tiny": {
       "artifact_id": "convnextv2-tiny/image-classification/tiny/forward/fp32/dynamo/static",
       "category": "image-classification",
-      "config_sha256": "ab9932ae84c5c9cd75f817b5b82291f5d3217902f8da23666a2d8a9bf1d8c8b9",
+      "config_sha256": "fa0d361ed5b35fedf233cd5e92a202355ae2f1ba9c614c66744af24cc731dc7c",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -13404,7 +13404,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -13413,11 +13413,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "e14bba9ac10269efa3aa4e514397e5b622e6d75dfc141f5bc3fa01355d7192a7",
-      "resume_key": "5f4088c6d61386d1c665aa0879e0b0c1a75b61a9ac5d99dfb35c594d79da1f35",
+      "resume_key": "77ebb81f1eff04e6391874be13b9c9f3ce17aaf5909aa1593beca77c4f335bdc",
       "schemas": {
         "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
         "aten.addmm.default": "addmm(Tensor self, Tensor mat1, Tensor mat2, *, Scalar beta=1, Scalar alpha=1) -> Tensor",
@@ -13435,7 +13435,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "109223cfcec870597b9ed546399f21d62c3244a4eed66ee716a16451c7ae6a83",
+      "source_key": "fd3e37722ecd81cc5bd7f27e7aabf8c2e3cd190f59a6d5edd6ccbdd149b19669",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -13487,7 +13487,7 @@
     "depth-anything-small": {
       "artifact_id": "depth-anything-small/depth-estimation/tiny/forward/fp32/dynamo/static",
       "category": "depth-estimation",
-      "config_sha256": "b90c35a24669b89475c5daa21745dc49982d0885284b925d9ccd86b505083206",
+      "config_sha256": "812f1ea4d5d94e55d168d82a0ea37ed1a7bc2f852d6557f6658e5c5fadba59b9",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -15532,7 +15532,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -15541,11 +15541,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "94122ed17a1def26ef4f3a2ad2b5a3e6b907c8f71812e883ce139ad8c5a00bb2",
-      "resume_key": "fd51c15eb69374c30e95f1455bcdbd64103b43d54200dc6d8391a01a7d6e4852",
+      "resume_key": "0a3a471431389ae09360f3dbf3ecbf4586094a0269de1f38efb0573d94b77b77",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
@@ -15588,7 +15588,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "da4de2df7bf3776e838be1a35c16b8a32ef5d0416eb649bf4d50da64a589d682",
+      "source_key": "69bcc672d27e9c94c5e053a35f02d9200f747de3033ba5fb1b6d0ecc658cfbd6",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -15640,7 +15640,7 @@
     "dinov2-small": {
       "artifact_id": "dinov2-small/image-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "image-embeddings",
-      "config_sha256": "208eabfc725b1dcddd78d3e051cbf9d59ec6a07ec79626699ba1c1677540b431",
+      "config_sha256": "a0fb7ec2978763bf801e70af5f0932691eef10d774f5a39ae8a2a155340e7e83",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -16901,7 +16901,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -16910,11 +16910,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "a52ebfbbba6d28e14332cf45717f9369a71b289f0429341e66555c1167bd03f3",
-      "resume_key": "384a72d303caa2d7ba073ec7096c126fdc9ba29175ed6b716832f9305a38e747",
+      "resume_key": "c18a2577f14354f17a7a67bb617980f32cc19d4ea78d0687da9ef1690c2ca595",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
@@ -16952,7 +16952,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "941dedd6d643556910c254a00e2116e17ec65d03cc1c3f94bf24564d13ef42f2",
+      "source_key": "40656cadd28cb66f6d251d39d721272f86afdb8699daf921951f5ebf54c468e0",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -17004,7 +17004,7 @@
     "distilbert-base": {
       "artifact_id": "distilbert-base/text-encoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder",
-      "config_sha256": "0a7befb729e15e2b1a7dfafacc8d76a6ad418e0f6710bc3ec3f08395d85fa453",
+      "config_sha256": "4e2b38ac124a48bb569e1c4e035a727cb8a9c7fc6f2ec2a020519994fa7154f7",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -18281,7 +18281,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -18290,11 +18290,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "f66cc7342b66300aa2a22aef46e791f0b0095c631dab0da54b1aa34d01aeff0e",
-      "resume_key": "638b847542858a0a19244299804f811a914583923e6134b81fd00ea05a497e98",
+      "resume_key": "cc5297ec7a0b5dd816d1814b463314f90873f6e542795a982d18dc4df43e7b27",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -18335,7 +18335,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "31786b04cd0eecc84e560ad046f9f89f4d63ded730c78db2ccdc0d23177c75b6",
+      "source_key": "caccace9da07acfb8e382d3474d46935259c2288a6c513de7ef27ddf1a6ed2d5",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -18387,7 +18387,7 @@
     "esm2-8m": {
       "artifact_id": "esm2-8m/protein-encoder/tiny/forward/fp32/dynamo/static",
       "category": "protein-encoder",
-      "config_sha256": "b0ad714fe8eed091765b86b0ea1519ad096319ded150f03527fcf102a9e97598",
+      "config_sha256": "c6bcfce352858d4e9148e0aa4f61b444c4d6520121101e57801be720a8715d07",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -20442,7 +20442,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -20451,11 +20451,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "ed6ab40cf6d90ada6ff65eafb9c49f9f3b68077247dcff78b0af50c6b16e798f",
-      "resume_key": "59602a61c7ffb52981186ac2d5e2aa83f5cd0f1c8f6d4f6105303efa512f1cc0",
+      "resume_key": "4142f8e92a9e3200791d638a611121be48f0f3c33e3079dce3b9f8978ab1a4a4",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -20512,7 +20512,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "135adea03b3df726210f637c20660731246f50ccf70f61cdfdce16ac37ba4bbe",
+      "source_key": "5a42cf7d84febd8420ecebaedd45893527af68c4ffc34603b899c3f9a85f93ac",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -20564,7 +20564,7 @@
     "gpt2": {
       "artifact_id": "gpt2/text-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-decoder",
-      "config_sha256": "0ad0b863d7523c908ae23cfa5f86a8356caaa93e28ce197fd0e00a9b0b65fb0c",
+      "config_sha256": "63a47672812e7bd8d333a486e6020a670a2eaedc3c29783b9866bf90adabaecf",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -22167,7 +22167,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -22176,11 +22176,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "984f17128a9188df717221259b8555427bf60805bc5f563722a3cd41f90596e1",
-      "resume_key": "4cbb9b6a3f2d484b3f797bfd86dd8b9c8f6e52ae642aa114c442b79e89c0e660",
+      "resume_key": "265bcf6c0d9436d76fe01cefdd22a8b4e31938d4117d084a7f91ee1ca3e9a8ee",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -22226,7 +22226,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "91acc2144bef51d3d6ff6b8e75266540207cd2cde94925af8f9f0a4f64e5dfe0",
+      "source_key": "db342b61151bc712e0b594691a587edf6d2fb9998fdb47485c499f4084047e08",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -22278,7 +22278,7 @@
     "layoutlmv3-base": {
       "artifact_id": "layoutlmv3-base/document-layout/tiny/forward/fp32/dynamo/static",
       "category": "document-layout",
-      "config_sha256": "1f259a87ce1a0fa192a02d8257003960d4b2aeb229a530d9943628a12acf9cd8",
+      "config_sha256": "ad888cebade759895c73a3ad640113999a01de8fedf9882bc2b94258f4d7d42f",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -25389,7 +25389,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -25398,11 +25398,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "1ba628bb9f35857ea98fa828d475b48f8fecdd8d4891e31a743b564211063141",
-      "resume_key": "006920c2b86267ff0d8225caf0868512bea6b0056f3562ec0c4e792e74f1110b",
+      "resume_key": "3c014fa83f8a9c0865bc438e64ad3aa32447e222ac6fbafd66d13eda98571890",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -25469,7 +25469,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "04d36473c902a4eca6110b31a5b0fcf7626bca32d0a0326bcf5f035f9ae2de6b",
+      "source_key": "7a66b702800efbdd21722225a206079111f818e95b4cba954e66c1f67a4323cb",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -25521,7 +25521,7 @@
     "mamba-130m": {
       "artifact_id": "mamba-130m/state-space-decoder/tiny/forward/fp32/dynamo/static",
       "category": "state-space-decoder",
-      "config_sha256": "ae5bce97634b33149ab061498e8b8785fd63d4717d6988d2984f5e81f476e718",
+      "config_sha256": "b6be0784080cdfd43533bd0435749f078951ba1f4c847cd2c79b09b33580c4fd",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -27924,7 +27924,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -27933,11 +27933,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "984f17128a9188df717221259b8555427bf60805bc5f563722a3cd41f90596e1",
-      "resume_key": "4f6b04b4a59a177668ec732562eed71bcb75e367a740eaad878f71dfece3d1ff",
+      "resume_key": "64f67b8d498af6c429ad918f42bd29b97f0299ffce945d66db3937ae3c5e2500",
       "schemas": {
         "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
         "aten.alias.default": "alias(Tensor(a) self) -> Tensor(a)",
@@ -27982,7 +27982,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "4f01237c43c3a1f834111ce21b77e12f05df404a18de0e4ecb30effc89a2638e",
+      "source_key": "5e2b089319663c13a54ae2b1eb4412d9ca358937ebc517c745cec63cc37ee2ac",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -28034,7 +28034,7 @@
     "marian-fr-en": {
       "artifact_id": "marian-fr-en/text-encoder-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder-decoder",
-      "config_sha256": "c32da695f2b6e75556bb2436098c66c43d52e5e2fb78cd31a46ab94d13455b96",
+      "config_sha256": "23c44f68e5ae00229a0b080e40bcd302806b8e4e3d697ee34b1253c8632421a8",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -29792,7 +29792,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -29801,11 +29801,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "59c652d7ac5a6e45392efd800c3f4b7ef7cd89f5ef2e7d9b2a4b4fd8c935ba05",
-      "resume_key": "28cdffc8da7015231a4a77fb88f8629345f53ab3b9245413bd11027af3fdb0e1",
+      "resume_key": "a061970114d8bbb1a90c2344291624e7517de266cff22a53c72687042d5e1cbf",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -29849,7 +29849,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "79d03e3b42769841084216a0f2d4e289b1ff9d35b9b6c01254e32dbbc758c7d2",
+      "source_key": "359b478f05e77970517fdfada50c13a4e1978690437e61d047d124d836ffdb38",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -29901,7 +29901,7 @@
     "minilm-l6-v2": {
       "artifact_id": "minilm-l6-v2/sentence-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "sentence-embeddings",
-      "config_sha256": "fc2747babad4ef17fe627e2ca9df6e83d863e1b53f263791fa819136f28abb86",
+      "config_sha256": "0de90b0bc1642dbfbb1d04146afccd4e5c4c53c76770b57b7fd09b580603f9d9",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -31484,7 +31484,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -31493,11 +31493,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "90ea739e91244a63cbcfacc561bab6296a4cf83b35aa52de95fb2e6a1e037a52",
-      "resume_key": "3b4423b8633ab59749c033b8902f80625658ed0249b477ed74372f6a8af90cd2",
+      "resume_key": "c3cbc928a4e68c6900165392cb2f59fdbb0939dfaa3542daa82ea52c9acb9a05",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -31547,7 +31547,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "26bb7948703c8dde8c34cdd004b8212346a433518b06e0a63c927cca6e599086",
+      "source_key": "a3f0b69d640af8a02f003caab11154e3c18de75ff2db1069d267046d281b7c22",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -31599,7 +31599,7 @@
     "mobilevit-xxs": {
       "artifact_id": "mobilevit-xxs/image-classification/tiny/forward/fp32/dynamo/static",
       "category": "image-classification",
-      "config_sha256": "83a089dc4c98a4bdb825c624f7faf3898b558b1aa13e30914cc428ad2aee8eaf",
+      "config_sha256": "667f8e9861dfdc9ce4508e560e733404e3087090c899973977d38ce5c9273114",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -34422,7 +34422,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -34431,11 +34431,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "ae4d5ad167d2c4034a2b447d36f99ed35f7ac5fa36bb5fd555293aaba52837cc",
-      "resume_key": "03feffb8e44f883b1b60a8dae04096d61ca933f3b98a92382a4bac98054a89c6",
+      "resume_key": "35dc11af5e021a4f3837b8536b245d7b094e21d01d78aac8b70f3c118093103d",
       "schemas": {
         "aten._native_batch_norm_legit_no_training.default": "_native_batch_norm_legit_no_training(Tensor input, Tensor? weight, Tensor? bias, Tensor running_mean, Tensor running_var, float momentum, float eps) -> (Tensor, Tensor, Tensor)",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -34468,7 +34468,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "033f9438255c0cded078c0c09bd3748bfe90852d4eef52a5155f41b41cdeedc8",
+      "source_key": "fdb2bf46bf292e8effd54ebbc264092604c37ffbea689cd4e14eee0ac18eafc2",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -34520,7 +34520,7 @@
     "modernbert-embed": {
       "artifact_id": "modernbert-embed/sentence-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "sentence-embeddings",
-      "config_sha256": "b6e733314a4565b2b1853b7bd66ba4303d040c8ba9241dd8147c9f6c31e525d8",
+      "config_sha256": "511933f932b1a23cc39a2b94704b4164274a7541dad88256277d032e63642868",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -36447,7 +36447,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -36456,11 +36456,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "39e3a44e987eedcffc1c9bb6393398eb404247a90a9a48b535bf76a8dbed2f54",
-      "resume_key": "20e1e7102ba0286cf9adb09cc97ad8d99b20966ca7beeb7ca3d22969a924bf54",
+      "resume_key": "614fdd9dfed708902383537a84edfef6c2fde28747f2f72b765e25aa3005adae",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -36520,7 +36520,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "2b21a86f4885298c86d0d047284700a01122ed34968729867c45d9f35dedd549",
+      "source_key": "f25cc69d91b96ccc0bdfa31593c6682b793a804556687b667a6bcad9f000e0ab",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -36572,7 +36572,7 @@
     "mpnet-base": {
       "artifact_id": "mpnet-base/sentence-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "sentence-embeddings",
-      "config_sha256": "945c667e8aa38a91370bb6bd84d65c9b3c17ae54fc1fd38ebf2c345712ba1fd6",
+      "config_sha256": "16366e5374841ee41d724ef6298ba57a3c0eb3e644ef161f2bc07512f54107de",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -38803,7 +38803,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -38812,11 +38812,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "39e3a44e987eedcffc1c9bb6393398eb404247a90a9a48b535bf76a8dbed2f54",
-      "resume_key": "3ec2e7bd20a676a367e680d205b559cfe030019fb3c67bff182a40b1f37a2f52",
+      "resume_key": "1b0c70f772953729660efc777e1604028f92187836ae3c1216f3ff574c1374f9",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -38876,7 +38876,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "762ac572df4445e16020f93569ab10958fc44bdcb6925ab391181d4b5d06c0a3",
+      "source_key": "6c45aea5221c1c31d95ca4c6d7f0d38e7542de57afca7530a67c16687e249a56",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -38928,7 +38928,7 @@
     "nomic-embed": {
       "artifact_id": "nomic-embed/sentence-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "sentence-embeddings",
-      "config_sha256": "fd814c25ff6be6d18a14f3c01d8ea4ac7e9e1bb0f231e0e8bbf68bdb811daff9",
+      "config_sha256": "b45b66c302c5946cdf3b4dbc378f286dca74ce55b0ca4dd891f011f0aae15538",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -40753,7 +40753,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -40762,11 +40762,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "39e3a44e987eedcffc1c9bb6393398eb404247a90a9a48b535bf76a8dbed2f54",
-      "resume_key": "c2444057b696aa7f27bf64d367771750294c83e65f92896acf202f33507d3967",
+      "resume_key": "0a0628e36d9f6e664941c71c4fa809fc5b58c9c50297c17b98be750d3431e3a4",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -40819,7 +40819,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "e8fa0aebb708aa7f212a3ae8cdf6a9510c3f6161d33ebb04c3cc15f3d62b33fa",
+      "source_key": "61281e257facc7fa5d234edb0cc51cc7c984ba3a2f5106da9fae56c591e63c46",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -40871,7 +40871,7 @@
     "owlv2-base": {
       "artifact_id": "owlv2-base/text-conditioned-detection/tiny/forward/fp32/dynamo/static",
       "category": "text-conditioned-detection",
-      "config_sha256": "5a40116bc17f8f042393c4bef24ac737b26d3e178ab6fca02c6b1db31ecc4e2b",
+      "config_sha256": "7c41420792c420c7c72aaf412eca4e539b1c0724d62095efd89bac645305cf22",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -43661,7 +43661,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -43670,11 +43670,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "36273a25fa84b515535c5ed175884aa1438e62ffa90f970fc0f5563f1b341d40",
-      "resume_key": "553bf5d48f66f18483be2113ed2dcc562f4027e6c937c5048f001c872cdf154d",
+      "resume_key": "9640c7e07e72130cfd67b2fb9ac40f5c93918f867e5d6fd0939c8d7d4fdb7492",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -43738,7 +43738,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "baa3bfea5fa9fe4d424f03b9fb79d9071b057c4da08947e45b046bd89d31ef94",
+      "source_key": "4e602c4d26d383a03a9e8921ad643f15022de7066c94de763ebb260e3d405b50",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -43790,7 +43790,7 @@
     "pythia-160m": {
       "artifact_id": "pythia-160m/text-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-decoder",
-      "config_sha256": "75029acd9b7f567687999c30ab78490fca5ba884b2346a516864a4775f5519c9",
+      "config_sha256": "1bb7a6d792de23d3b90ecb32d55b797ccb213719827f5ef7ea091f96d2ad1dd8",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -45466,7 +45466,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -45475,11 +45475,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "984f17128a9188df717221259b8555427bf60805bc5f563722a3cd41f90596e1",
-      "resume_key": "ed9b53d42e01446c95945d0cfe2d64ce9592c59e55ed929a8a5711b7de83e55c",
+      "resume_key": "07bc7c5c991e9971130e94ed33b1d6d990190b39c3cd7292514f09f4317c7492",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -45530,7 +45530,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "b4550ed102880d8cdab55e43e9d3bf69a305381d956eae27ee7025d8b5de8018",
+      "source_key": "c87e1c8c27bfa22f175b1ee61aeb5e952c5d68818c759b69609160b7d6167a37",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -45582,7 +45582,7 @@
     "qwen2-05b": {
       "artifact_id": "qwen2-05b/text-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-decoder",
-      "config_sha256": "d199d2a6f564c8d535c67f5e08c52771609b5a11d87c5f87270156a123bc5013",
+      "config_sha256": "526013c918620f43428d68c268fbd3c3713f134a6a6ddafafd2892ddc0952a65",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -47294,7 +47294,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -47303,11 +47303,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "984f17128a9188df717221259b8555427bf60805bc5f563722a3cd41f90596e1",
-      "resume_key": "1f4969effc80b64ddfc6c08b2a3eb886df3f5e3b25c3165d6bc0a526384434f1",
+      "resume_key": "b9dbf470becc4789dd347be8d869ec10b16700fa1ff505feee310c21512484d4",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -47358,7 +47358,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "ec715eb12ebef001ea628ccb15220c824758dbd846dd36fa8c799810caf1b9a4",
+      "source_key": "712d3c233695d0e7cc24ee2c09e04d0ef9dce249ddf6697a723b541910ec7e0e",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -47410,7 +47410,7 @@
     "resnet-18": {
       "artifact_id": "resnet-18/image-classification/tiny/forward/fp32/dynamo/static",
       "category": "image-classification",
-      "config_sha256": "60f6b59964634e4a337f246f2eeac0deb07fecf67ec79f830b6654694276b87c",
+      "config_sha256": "533ce3031be777d6c1edace7c77f11c46a89aa9b4030b8e5eea1dcff23f511a6",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -48039,7 +48039,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -48048,11 +48048,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "e14bba9ac10269efa3aa4e514397e5b622e6d75dfc141f5bc3fa01355d7192a7",
-      "resume_key": "96639ea414c9457ec708205ad15892ed421bb485cda7e3ea296adb983465cc02",
+      "resume_key": "202ef12195ca86eb489fef19f3754e947a3e43693eea3457dbdf854e9c9d5790",
       "schemas": {
         "aten._native_batch_norm_legit_no_training.default": "_native_batch_norm_legit_no_training(Tensor input, Tensor? weight, Tensor? bias, Tensor running_mean, Tensor running_var, float momentum, float eps) -> (Tensor, Tensor, Tensor)",
         "aten.adaptive_avg_pool2d.default": "adaptive_avg_pool2d(Tensor self, SymInt[2] output_size) -> Tensor",
@@ -48072,7 +48072,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "97ba5f7bbe769a7b8f8159c84a1999cfa416e996cdf7cbecff6371ebd8f99e4b",
+      "source_key": "6538c114e2b757d38660669dcf3b6719c89900505025b82d4f9227f9e5974b8f",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -48124,7 +48124,7 @@
     "roberta-base": {
       "artifact_id": "roberta-base/text-encoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder",
-      "config_sha256": "8ac11fd8c6b1135f0c983ab72db8d2d99c20c64a0c3bc7af2f289656a45b99a2",
+      "config_sha256": "05b07198ff709f8ec2465187baaa5fe551ec7f8bbb648d5f6e7f92ad7165c40d",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -49774,7 +49774,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -49783,11 +49783,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "ed6ab40cf6d90ada6ff65eafb9c49f9f3b68077247dcff78b0af50c6b16e798f",
-      "resume_key": "3ac36817f099175b6a19df76edb4c78c74d135eb4798e06ef6a5820551058268",
+      "resume_key": "8b37aca78afb071cc6e00044a625acc886b7eb0f00193e9461d6cdd187c3d5d9",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -49834,7 +49834,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "539429250bf20d81e4cc556e6092c8cf2b2a105ed7306de9308aea25f062a94b",
+      "source_key": "0b88c8724c87e1ae569fcccb718ba34b36ea0abbd19fab63234db666d1b95939",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -49886,7 +49886,7 @@
     "sam-vit-base": {
       "artifact_id": "sam-vit-base/prompted-segmentation/tiny/forward/fp32/dynamo/static",
       "category": "prompted-segmentation",
-      "config_sha256": "289f7d523c60fb46821d07f77718980123ef1a29a7f98a17e14c1865b5ed3b5f",
+      "config_sha256": "cc2bc8bfe4ee880b53a75297a7cd887e1a7ab81e869fb432e84a2e7dde73fa95",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -55019,7 +55019,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -55028,11 +55028,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "35d8fff1a43f7cacaa27b7543a70752a335b481eff4341d3ea7c7b238f2948b2",
-      "resume_key": "9d1bc571ee53da8832653c993d6c5e1b436bd151f075cfee526c7f8fda5caa25",
+      "resume_key": "d5775ee6f05f513569a5aac69f5bd11a7c28c2a3cfdc0cb16be0b6706bccf6f8",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten._to_copy.default": "_to_copy(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, bool non_blocking=False, MemoryFormat? memory_format=None) -> Tensor",
@@ -55100,7 +55100,7 @@
         "aten.zeros_like.default": "zeros_like(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, MemoryFormat? memory_format=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "1de0c46d999ea70357eeb7aa7837578bd8a14f333400a485e5ec282029b1b024",
+      "source_key": "f22d860f488de178d8a8de13ece2c60ff5d55fc628556d6f57e0c03848c3a5ec",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -55152,7 +55152,7 @@
     "segformer-b0": {
       "artifact_id": "segformer-b0/semantic-segmentation/tiny/forward/fp32/dynamo/static",
       "category": "semantic-segmentation",
-      "config_sha256": "88141c424c7c872a6df3f247f2e695b5044388144261f71f47fa6184c7499b92",
+      "config_sha256": "f832e65788d9c1f2c004936fe932b06abfd5004ed78f36fd7140275a27ba94b0",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -58887,7 +58887,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -58896,11 +58896,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "d52471c7614603596fed646bd4986779671ef990895bbf5bce454dcba7cef12d",
-      "resume_key": "68420278fef39cf5132cb760ccc64f316af436db9b13620b448daf13d934ab52",
+      "resume_key": "87b718ead22a98acbe5280cd54c976e701fb6e7cb3daef116260904ad9af0e9f",
       "schemas": {
         "aten._native_batch_norm_legit_no_training.default": "_native_batch_norm_legit_no_training(Tensor input, Tensor? weight, Tensor? bias, Tensor running_mean, Tensor running_var, float momentum, float eps) -> (Tensor, Tensor, Tensor)",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -58932,7 +58932,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "3e13370027939f1d07f1a07dda576ec7782f1a112f58d09742cb3dc950dbf540",
+      "source_key": "67c50430dcb9bc3a861f48f2ca4106b19b5d315cec7a6cf0a5371111a01c2ddf",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -58984,7 +58984,7 @@
     "smollm2-135m": {
       "artifact_id": "smollm2-135m/text-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-decoder",
-      "config_sha256": "829603bba24573e86fa7eee119b4b2a447e7875f2d67547dd13f3d7824b4519e",
+      "config_sha256": "6dff29e4ff72b0005d499a4ce9ef273579305ba883ee390af02433bc1718ab9c",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -60616,7 +60616,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -60625,11 +60625,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "984f17128a9188df717221259b8555427bf60805bc5f563722a3cd41f90596e1",
-      "resume_key": "ca44a862631927ee7dde553648186ff6f705a516da3cc5a43b127e5e8139a36e",
+      "resume_key": "186cc1f41029a18f5c2f388fc97c0df6e1b2fa72237f397675010e81dfd07699",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -60679,7 +60679,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "40683dd695713e2bdec036262d3b00c9d758212ea28802f7ed343651f61614ce",
+      "source_key": "afa77d8f550b76004359efe715b96be8ce2f7beed170b5d673d52f90d2cbab9a",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -60731,7 +60731,7 @@
     "smolvlm-256m": {
       "artifact_id": "smolvlm-256m/image-text-generation/tiny/forward/fp32/dynamo/static",
       "category": "image-text-generation",
-      "config_sha256": "55cb6f8f4b1e573d44fca16714cb2955d3d2a9092f881711403578a2b8a2ee98",
+      "config_sha256": "538617a251ee1d2bfcc59c6dbd497e252bf3c7c294437c2cc66c4258604b5e40",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -64922,7 +64922,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -64931,11 +64931,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "39ebbe4dc157587551dd8caa0af91bdba6290def0898d4caffe000d809d64252",
-      "resume_key": "473a215a36d63b31fde0b3f7745bfbaf7f446f2131c9bdc2eac8550e20b5c923",
+      "resume_key": "e461c12f7c16249d9e67a00539fff270db08c069f8149b1a2d1fb42623f288cf",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._assert_scalar.default": "_assert_scalar(Scalar self, str assert_msg) -> ()",
@@ -65012,7 +65012,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "c7e76ff4e62ec82b06d67c570f41b7af19727dec9e8f28543189b1a252d6907e",
+      "source_key": "39950a3f29a63b3bf345c404dd6a098b88142659f1c617a57e2b424d6294cc84",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -65064,7 +65064,7 @@
     "swin-tiny": {
       "artifact_id": "swin-tiny/image-classification/tiny/forward/fp32/dynamo/static",
       "category": "image-classification",
-      "config_sha256": "195fc5055d3ab309b247fc8d2cc08b0dbcf9e187976b91235d1f9700068a288e",
+      "config_sha256": "1b8e10cefbb4f69a06922028ede2a34b307f8b6fd5cb2f3ddd30b429731a08c4",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -68605,7 +68605,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -68614,11 +68614,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "228efbc25a3b36437f7522049b303d8cb707eb619c81b574197f7616d9555dfe",
-      "resume_key": "d15c913d2f3b7b2c446a2bebef1eec1578ad1a2bb289a8e137b0954677f36ee1",
+      "resume_key": "ff893e82b9933a23a2fa9ebf0fd4767b8efbf35ca937ab9b1420bd3ff258affa",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten.adaptive_avg_pool1d.default": "adaptive_avg_pool1d(Tensor self, int[1] output_size) -> Tensor",
@@ -68656,7 +68656,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "0ab038be7a3c0633e5df7b48eb1cd353a3d6b7d554f8d01b7ee9e928011c9980",
+      "source_key": "94c27ab911f641c45c58f258c6cd7af10b78d891de863c0f4cabda853bc0f7fb",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -68708,7 +68708,7 @@
     "t5-small": {
       "artifact_id": "t5-small/text-encoder-decoder/tiny/forward/fp32/dynamo/static",
       "category": "text-encoder-decoder",
-      "config_sha256": "1c9df1e3804f4afd8d6b46024a5f5796757b04caf4e5a483d297bfee7f4a2ddc",
+      "config_sha256": "abb448888c23b592144ec99ccdddd610f81a061f0500a9624d8f9e53d881176a",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -71120,7 +71120,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -71129,11 +71129,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "59c652d7ac5a6e45392efd800c3f4b7ef7cd89f5ef2e7d9b2a4b4fd8c935ba05",
-      "resume_key": "7d2f2083fbc24bce8f095d3f87528aadc7d1b5546396391115ce475b1fa53af9",
+      "resume_key": "7a105835b537d0c520b1792d7c0f63f5e4627b05a0ad49247e5c4665f219c1d6",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -71188,7 +71188,7 @@
         "aten.zeros_like.default": "zeros_like(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, MemoryFormat? memory_format=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "44ebe04774d2962deeab88129ee0b99dc8b233507c7fcd367b244562c5595551",
+      "source_key": "ae284332ff6763749ee47605a0f541c74edf8f4f9c1dd587da6a2cf3148d62c9",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -71240,7 +71240,7 @@
     "time-series-small": {
       "artifact_id": "time-series-small/time-series/tiny/forward/fp32/dynamo/static",
       "category": "time-series",
-      "config_sha256": "8ac54fd191b7f2377412915d11492ea18930be0bc245387f13935368a3416764",
+      "config_sha256": "cbbc043b18f450b99c59e82f963495df208fe7947221349fafdf7ca80d41573a",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -74155,7 +74155,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -74164,11 +74164,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "f7021159aa174a06d6b618cc7cffe71f9109c8cca4837951165b20bfc7f7071d",
-      "resume_key": "31b38ba033de9fdaeb33fb81c9b5258eadd7117790d0a9f04fbe182c0970ede0",
+      "resume_key": "c60e73e8405ae61ed33c13057170574ba1b31122106e61fc9cd33adaa8862ca6",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten.abs.default": "abs(Tensor self) -> Tensor",
@@ -74221,7 +74221,7 @@
         "aten.zeros_like.default": "zeros_like(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, MemoryFormat? memory_format=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "7da23f6ab6350bda2f2c171e49c0caab6b4f9484eb7a3c8b184a41720219d8e0",
+      "source_key": "c0b1504fc77099acfc2bdb54cacb3c7fe123bd013c8d2cac9f5b40a9340e9dc3",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -74273,7 +74273,7 @@
     "tinyclip": {
       "artifact_id": "tinyclip/image-text-embeddings/tiny/forward/fp32/dynamo/static",
       "category": "image-text-embeddings",
-      "config_sha256": "55aaf96235f176a73e3d8c96e28f21ea56b3c458300fc2eede973fd08bf03dc2",
+      "config_sha256": "196b08557203bd55e9669987307a71b4ab8b9be962a100dd266e309a2fe2e01c",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -76420,7 +76420,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -76429,11 +76429,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "f3f7de23a9d5ecffcf1f58ab0c6cecec6eeecfd4a558d215946a1d6381d795dd",
-      "resume_key": "b138cc10e57ddedee3ccd0e5863e747158986e375139d73ca4e0bb0ae3c745af",
+      "resume_key": "cb4c64cfb0b62b47dba80bfc8cdac3afc7445b74756c5dcfa87c7b9b5c68e2a6",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -76487,7 +76487,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "2803209bd4ff5ccebaba4eb36b1a7cafd4957ae7633dca0b747a2b5a73aea9ff",
+      "source_key": "e93233dba731e9f3062bef964e217013c9d7ac81d521b83a329341ca53071ea8",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -76539,7 +76539,7 @@
     "videomae-small": {
       "artifact_id": "videomae-small/video-classification/tiny/forward/fp32/dynamo/static",
       "category": "video-classification",
-      "config_sha256": "e6ca327e41ad681a30014bd607c1fcfb08efe0d3bc516001004d45e279a468a3",
+      "config_sha256": "d08663d5f9ccf1fa5c6ba6952b8640545070039e1acce441bcfe1c948dd0b89a",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -77542,7 +77542,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -77551,11 +77551,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "a8f529afd086cba239791c461be95e6f64a8d484a34cad1b508b01370547fe30",
-      "resume_key": "6d45f3cc44bdd3fe906d43d927ec9028a82050b2ba6fcc11d9a9e790953d9967",
+      "resume_key": "c7f5d4ae0404661d7f9b8302e021d6496e4fed68178fbebf60801d2fff883f21",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten._to_copy.default": "_to_copy(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, bool non_blocking=False, MemoryFormat? memory_format=None) -> Tensor",
@@ -77588,7 +77588,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "3b07fbe5931ae97d9b7fabb8271f78bf3a4d08ece7c4394742a2ff972f8b908b",
+      "source_key": "dcd661b1100aa350f85fe114be650252ef16a136928d9131896613ebce5c1645",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -77640,7 +77640,7 @@
     "vit-base": {
       "artifact_id": "vit-base/image-classification/tiny/forward/fp32/dynamo/static",
       "category": "image-classification",
-      "config_sha256": "a1df952be763b771007e63c068e3bb4aa96bbe0f29a33cac563a2d40b4e9f3f2",
+      "config_sha256": "d8914eeda1a6f2c13bc0c33c519f34c4671790e5dea2bb2e26de02b91c8efb25",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -78893,7 +78893,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -78902,11 +78902,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "e14bba9ac10269efa3aa4e514397e5b622e6d75dfc141f5bc3fa01355d7192a7",
-      "resume_key": "eb31aab1139f926b13ac3c484d1df7e26bcfaf71444fc90edb5aa3aebc152582",
+      "resume_key": "6888a625070aee3627cf9a8664226a4d233d0236f8305a85f85c6464bec6a3e6",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten.add.Tensor": "add.Tensor(Tensor self, Tensor other, *, Scalar alpha=1) -> Tensor",
@@ -78944,7 +78944,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "980fcf968eba9fbb13b8e2813cd9db93e2dcef87cff03bf59df36422b1f0d028",
+      "source_key": "95bdf02885dad1fad87b59035f74c836e648907f56cf44f21169703f69d34d47",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -78996,7 +78996,7 @@
     "wav2vec2-base": {
       "artifact_id": "wav2vec2-base/audio-ctc/tiny/forward/fp32/dynamo/static",
       "category": "audio-ctc",
-      "config_sha256": "787c70419ae79c910f171aaffc40fd6bba2f24ba78e21dd284a1df94648d9d4f",
+      "config_sha256": "8f9e294857ccf9630155c5614f5bf6976ce5fef0266e6ba3a0207b0e754ac3b2",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -80432,7 +80432,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -80441,11 +80441,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "bd9792938a8e5f8e4ddf45f1768eb37033f6daa72e9d73723e0ba21ba27b978f",
-      "resume_key": "28cd3ea2e82270c5ea12ec9e4050aa7d76754b163e95b4c80db8b293b890c9b4",
+      "resume_key": "4288dcf8f49978d6aaf60f12955450be8ca358da788ef2ab27806bb51c8a40f0",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten._weight_norm.default": "_weight_norm(Tensor v, Tensor g, int dim=0) -> Tensor",
@@ -80486,7 +80486,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "888e5c3425a7fb757d74ceab569e6793d50fa248482645b893d617555263a314",
+      "source_key": "61b89d3e306de702341f3bc5ecbd33e83ddce73d19ed188790007b1461fea29a",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -80538,7 +80538,7 @@
     "whisper-tiny": {
       "artifact_id": "whisper-tiny/audio-encoder-decoder/tiny/forward/fp32/dynamo/static",
       "category": "audio-encoder-decoder",
-      "config_sha256": "08ea0ea1a4d1492d7054e3847d653773542461e38e560d13c7683fc36a176e9e",
+      "config_sha256": "5224cd5ce54b2723c0f6859440fd34cf3d2ac3aafe95ac978b9926400deaae68",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -82633,7 +82633,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -82642,11 +82642,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "7d10f7fb603898becbeed17427c54a0caede38e12fdd9914a279bc792f6f86c7",
-      "resume_key": "445620808d86be2b4777a9e3ea3f9f8406337384712bf36416a82acc81237c8e",
+      "resume_key": "179d6eb1c73635f5dd7759d9a6857f96f88bb38da705b90c3add1ebfeb2d115d",
       "schemas": {
         "aten.__and__.Tensor": "__and__.Tensor(Tensor self, Tensor other) -> Tensor",
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
@@ -82695,7 +82695,7 @@
         "aten.zeros.default": "zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor"
       },
       "shape_policy": "static",
-      "source_key": "e66013f0e519a9a5bb81b1d740b29e795b00caf09abfd8c526d61c99e3d83134",
+      "source_key": "8dc6a25213293af746e2f8c64282d8176941fd84e9f255330790e31160794105",
       "stages": {
         "aten_facts": {
           "status": "ok"
@@ -82747,7 +82747,7 @@
     "yolos-tiny": {
       "artifact_id": "yolos-tiny/object-detection/tiny/forward/fp32/dynamo/static",
       "category": "object-detection",
-      "config_sha256": "20539b510127489e3f65c392d88fb4c51142644cd2fec4f2b3ac4cc5fa5483f7",
+      "config_sha256": "2adb57cb54f63933bcd061a3530c01c058f0e51df503916e85f80430fd794b2b",
       "dtype": "fp32",
       "flops": {
         "status": "not_measured"
@@ -84238,7 +84238,7 @@
         "core_revision": "1778bb45710d332b21082fa184c724df47d9b284",
         "core_source_sha256": "25a06fe1ed7f48798e42c99e854d2d3a66eb76e70708e53ee607add4ff3245aa",
         "device": "cpu",
-        "lock_sha256": "cf71b436b74d76a355de5b9653ee3470af53d6fdd4a3223a518e7639f7185552",
+        "lock_sha256": "794a93340160dac6a03e48e3db3cb9ed80648eb8e9586aa9550f5e4261504dc0",
         "python": "3.13.12",
         "tools_sha256": "ede0c31e9713c64923a8a691021410acb947cfd7298ed0d46a6241614278a354",
         "versions": {
@@ -84247,11 +84247,11 @@
           "safetensors": "0.8.0",
           "torch": "2.13.0+cpu",
           "torchvision": "0.28.0+cpu",
-          "transformers": "5.26.0"
+          "transformers": "5.27.0"
         }
       },
       "recipe_sha256": "972ef2e8448f8696a32c81f7e0d98d2c7acf4e0f440e9e20cde55d71aa61f647",
-      "resume_key": "6151eb814898c36fe91a8c66c4099649a5422b13dcb42cae91a91f3ebe8a5287",
+      "resume_key": "c79738e2978a34360b7f6a76aaf9d6d0f1338374e3d89f97ef9b0994846358af",
       "schemas": {
         "aten._softmax.default": "_softmax(Tensor self, int dim, bool half_to_float) -> Tensor",
         "aten._to_copy.default": "_to_copy(Tensor self, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, bool non_blocking=False, MemoryFormat? memory_format=None) -> Tensor",
@@ -84291,7 +84291,7 @@
         "aten.view.default": "view(Tensor(a) self, SymInt[] size) -> Tensor(a)"
       },
       "shape_policy": "static",
-      "source_key": "78811f7c448035e44e0735dd3efa92c8296fdb141de6bfff87e5f1d3d47ed171",
+      "source_key": "73114eaa6fb93006ac0bee47b790fbc68ad9f457379faaee48d42f43a7742792",
       "stages": {
         "aten_facts": {
           "status": "ok"
