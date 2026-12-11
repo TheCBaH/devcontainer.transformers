@@ -3235,7 +3235,7 @@
       "outputs_sha256": "3e322fdd7a6910400c5079cb9df76ea88c4579cd5e0321e1601e3491f9f14a1b"
     }
   ],
-  "config_sha256": "787c70419ae79c910f171aaffc40fd6bba2f24ba78e21dd284a1df94648d9d4f",
+  "config_sha256": "8f9e294857ccf9630155c5614f5bf6976ce5fef0266e6ba3a0207b0e754ac3b2",
   "model_class": "Wav2Vec2ForCTC",
   "recipe_sha256": "bd9792938a8e5f8e4ddf45f1768eb37033f6daa72e9d73723e0ba21ba27b978f",
   "schema_version": 1,
@@ -3245,7 +3245,7 @@
   },
   "versions": {
     "torch": "2.13.0+cpu",
-    "transformers": "5.26.0"
+    "transformers": "5.27.0"
   },
   "weight_source": {
     "kind": "random",
